@@ -1,8 +1,24 @@
-# Introduction
+# cocos2d-iphone and JavaScript
+
+## Introduction
 
 Since v2.1, cocos2d-iphone comes with JavaScript as a scripting language.
-That means that you can create cocos2d-iphone games in JavaScript.
+That means that you can create cocos2d-iphone games in JavaScript. You can call the cocos2d-iphone API from JavaScript, including receiving callbacks. 
 
-  * You can write your whole game in JavaScript
-  * or you can still write your whole game in Objective-C
-  * or you can develop some parts of your game in JavaScript and other parts in Objective-C.
+  * You can create sprites, layers, menus, batch nodes, etc... from JavaScript
+  * You can even receive callbacks from cocos2d-iphone like onEnter, onExit, scheduled selectors in your JavaScript code
+
+
+## Why JavaScript ?
+
+The benefits of a scripting language are:
+
+  * Faster development time
+  * Great for prototyping purposes
+  * Easier to learn than compiled languages
+
+The benefits of JavaScript are:
+
+  * Familiar language
+  * You can port you mobile games to the Web... for free!
+
