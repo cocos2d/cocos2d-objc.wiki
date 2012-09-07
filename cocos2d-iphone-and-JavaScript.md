@@ -22,3 +22,9 @@ The benefits of JavaScript are:
   * Familiar language
   * You can port you mobile games to the Web... for free!
 
+## Performance of JavaScript
+
+cocos2d-iphone uses [SpiderMonkey](https://developer.mozilla.org/en-US/docs/SpiderMonkey), the Firefox JS VM, to execute JavaScript code.
+
+
+## FAQ
