@@ -2,11 +2,11 @@
 
 ## Introduction
 
-Since v2.1, cocos2d-iphone comes with JavaScript as a scripting language.
-That means that you can create cocos2d-iphone games in JavaScript. You can call the cocos2d-iphone API from JavaScript, including receiving callbacks. 
+Since v2.1, [cocos2d-iphone](http://www.cocos2d-iphone.org) comes with JavaScript as a scripting language.
+That means that you can create cocos2d-iphone games in JavaScript. You can call the cocos2d-iphone API from JavaScript, also you receive callbacks in JS.
 
-  * You can create sprites, layers, menus, batch nodes, etc... from JavaScript
-  * You can even receive callbacks from cocos2d-iphone like onEnter, onExit, scheduled selectors in your JavaScript code
+  * You can create `CCSprite`, `CCLayer`, `CCMenu`, `CCParticleSystem`, etc... from JavaScript
+  * You can even receive callbacks from cocos2d-iphone like `onEnter`, `onExit`, scheduled selectors in your JavaScript code
 
 
 ## Why JavaScript ?
