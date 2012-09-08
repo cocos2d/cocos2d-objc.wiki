@@ -14,7 +14,7 @@ That means that you can create cocos2d-iphone games in JS. You can call the coco
   2. Install the templates
 
 		$ cd cocos2d-iphone
-		$ ./install-tempaltes.sh -f
+		$ ./install-templates.sh -f
 
   3. Open Xcode and do Xcode -> File -> New -> Project -> (select the cocos2d v2.x JavaScript template)
   
@@ -97,4 +97,19 @@ So, it is useful to do it when you are developing your game, but don't it for pr
 ### How does the JS bindings work ?
 cocos2d-iphone + JS uses the [jsbindings](https://github.com/zynga/jsbindings) project.
 Please, read its documentation to understand the internals and how to generate JS bindings for your own project.
+
+### How does the JS code look like ?
+
+Code copied from [Watermelon With Me](https://github.com/cocos2d/cocos2d-iphone/blob/develop-v2/tests/WatermelonWithMe/watermelon_with_me.js):
+
+        // scrollng Node.. all game objects are children of this node (or one of its subchildre)
+        var scroll = cc.ParallaxNode.create();
+        this.addChild( scroll, Z_SCROLL );
+        this._scrollNode = scroll;
+
+        // coin only needed to obtain the texture for the Batch Node
+        var coin = cc.Sprite.createWithSpriteFrameName("coin01.png");
+        this._batch = cc.SpriteBatchNode.createWithTexture( coin.getTexture(), 100 );
+        scroll.addChild( this._batch, Z_SPRITES, cc._p(1,1), cc.POINT_ZERO );
+
 
