@@ -33,18 +33,6 @@ The benefits of JavaScript are:
   * Familiar language
   * You can port you mobile games to the Web... for free!
 
-## Performance of JavaScript
-
-cocos2d-iphone uses [SpiderMonkey](https://developer.mozilla.org/en-US/docs/SpiderMonkey), the Firefox JS virtual machine (VM), to execute JS code.
-
-The JS VM is extended to support all the cocos2d-iphone API. So, when you create a `CCSprite` in JS, you are actually creating an Objective-C `CCSprite`. When you create an action in JS, you are actually creating an Objective-C action, when you create a particle system in JS, you are actually creating an Objective-C particle system... and so on.
-
-Basically all the cocos2d-iphone (or Chipmunk) API are going to perform almost at native speed. I don't foresee performance problems there. The possible bottlenecks could be when:
- 
-  * The garbage collector is run. Workaround: Do not create many JS objects. Reuse as many as possible
-  * Complex main loop code. Workaround: Profile your JS code, and if you can't further optimize it, write the expensive parts in Objective-C and create JS bindings for those functions.
-
-
 ## JS Bound APIs
 
 These are the projects that have JS bindings:
@@ -56,6 +44,17 @@ These are the projects that have JS bindings:
 That means that you can create a game cocos2d + chipmunk game using also CocosBuilder as the world editor.
 cocos2d-iphone comes with a sample game called [Watermelon With Me](https://github.com/cocos2d/cocos2d-iphone/tree/develop-v2/tests/WatermelonWithMe) that uses cocos2d, Chipmunk Physics and Cocos
 Builder.
+
+## Performance of JavaScript
+
+cocos2d-iphone uses [SpiderMonkey](https://developer.mozilla.org/en-US/docs/SpiderMonkey), the Firefox JS virtual machine (VM), to execute JS code.
+
+The JS VM is extended to support all the cocos2d-iphone API. So, when you create a `CCSprite` in JS, you are actually creating an Objective-C `CCSprite`. When you create an action in JS, you are actually creating an Objective-C action, when you create a particle system in JS, you are actually creating an Objective-C particle system... and so on.
+
+Basically all the cocos2d-iphone (or Chipmunk) API are going to perform almost at native speed. I don't foresee performance problems there. The possible bottlenecks could be when:
+ 
+  * The garbage collector is run. Workaround: Do not create many JS objects. Reuse as many as possible
+  * Complex main loop code. Workaround: Profile your JS code, and if you can't further optimize it, write the expensive parts in Objective-C and create JS bindings for those functions.
 
 ## FAQ
 
