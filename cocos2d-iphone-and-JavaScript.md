@@ -2,12 +2,22 @@
 
 ## Introduction
 
-Since v2.1, [cocos2d-iphone](http://www.cocos2d-iphone.org) comes with JavaScript as a scripting language.
-That means that you can create cocos2d-iphone games in JavaScript. You can call the cocos2d-iphone API from JavaScript, also you receive callbacks in JS.
+Since v2.1, [cocos2d-iphone](http://www.cocos2d-iphone.org) comes with JavaScript (JS) as a scripting language.
+That means that you can create cocos2d-iphone games in JS. You can call the cocos2d-iphone API from JS, also you receive callbacks in JS.
 
-  * You can create `CCSprite`, `CCLayer`, `CCMenu`, `CCParticleSystem`, etc... from JavaScript
-  * You can even receive callbacks from cocos2d-iphone like `onEnter`, `onExit`, scheduled selectors in your JavaScript code
+  * You can create `CCSprite`, `CCLayer`, `CCMenu`, `CCParticleSystem`, etc... from JS
+  * You can even receive callbacks from cocos2d-iphone like `onEnter`, `onExit`, scheduled selectors in your JS code
 
+## How to install it ?
+
+  1. Download cocos2d-iphone v2.1
+  2. Install the templates
+
+  $ cd cocos2d-iphone
+  $ ./install-tempaltes.sh -f
+
+  3. Open Xcode and do Xcode -> File -> New -> Project -> (select the cocos2d v2.x JavaScript template)
+  
 
 ## Why JavaScript ?
 
@@ -16,6 +26,7 @@ The benefits of a scripting language are:
   * Faster development time
   * Great for prototyping purposes
   * Easier to learn than compiled languages
+  * Portability
 
 The benefits of JavaScript are:
 
@@ -24,7 +35,55 @@ The benefits of JavaScript are:
 
 ## Performance of JavaScript
 
-cocos2d-iphone uses [SpiderMonkey](https://developer.mozilla.org/en-US/docs/SpiderMonkey), the Firefox JS VM, to execute JavaScript code.
+cocos2d-iphone uses [SpiderMonkey](https://developer.mozilla.org/en-US/docs/SpiderMonkey), the Firefox JS virtual machine (VM), to execute JS code.
 
+The JS VM is extended to support all the cocos2d-iphone API. So, when you create a `CCSprite` in JS, you are actually creating an Objective-C `CCSprite`. When you create an action in JS, you are actually creating an Objective-C action, when you create a particle system in JS, you are actually creating an Objective-C particle system... and so on.
 
 ## FAQ
+
+### Does the JS code run on a `UIWebView` ?
+
+No. 
+It does not require a `UIWebView` to run. It uses SpiderMonkey (the Firefox JS virtual machine) to execute all the JS code. It does not use Apple's JS VM (JavaScriptCore).
+
+### But does it render the graphics on a canvas element ?
+
+No.
+It uses JavaScript only as a scripting language, and not as a "web" context.
+For rendering it uses the same rendering techniques as cocos2d-iphone: OpenGL ES for iOS and OpenGL for OS X.
+
+JavaScript is used as a scripting language. It could have been Python, Lua or Ruby. JavaScript is being used as a simple scripting language. No "web" components are being used.
+
+### Can I run my game on the web ?
+
+YES!
+You can, and without modifying your code.
+
+What you have to do is to switch the game engine. Instead of using cocos2d-iphone + JS, you have to use 
+[cocos2d-html5](http://www.cocos2d-html5.org). Your game will run on the web WITHOUT changing a single line of code!
+
+As an example, the game [Moon Warriors](http://www.cocos2d-iphone.org/downloads/MoonWarriors/) run on top of cocos2d-iphone + JS, and on top of cocos2d-html5 without modifying a single line of code.
+
+### Can I run my physics game on the Web too ?
+
+cocos2d-iphone + JS also supports Chipmunk. So, you can create a physics game in JS too by using Chipmunk.
+Currently the Chipmunk + JS API does not match the [Chipmunk-JS](https://github.com/josephg/Chipmunk-js) API.
+We are working having the same JS API for Chipmunk. Once we have that, your Chipmunk game will be able to run on top of cocos2d-iphone and in a web browser without changing your code.
+
+
+### Why would I run the game on top of cocos2d-iphone if it can run on top of cocos2d-html5 ?
+For performance reasons.
+cocos2d-iphone + JS runs like 20 times (not 20%) faster than cocos2d-html5 or any other HTML5 game engine.
+
+Basically for mobile games you should use cocos2d-iphone + JS. And only use cocos2d-html5 for browser games.
+
+### Can I download JS code from the web an execute it on my game ?
+
+Although it technically possible to do that, Apple does not allow you to do that.
+So, it is useful to do it when you are developing your game, but don't it for production.
+
+### How does the JS bindings work ?
+cocos2d-iphone + JS uses the [jsbindings](https://github.com/zynga/jsbindings) project.
+Please, read its documentation to understand the internals and how to generate JS bindings for your own project.
+
+
