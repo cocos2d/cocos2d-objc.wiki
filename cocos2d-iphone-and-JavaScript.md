@@ -13,8 +13,8 @@ That means that you can create cocos2d-iphone games in JS. You can call the coco
   1. Download cocos2d-iphone v2.1
   2. Install the templates
 
-  $ cd cocos2d-iphone
-  $ ./install-tempaltes.sh -f
+    $ cd cocos2d-iphone
+    $ ./install-tempaltes.sh -f
 
   3. Open Xcode and do Xcode -> File -> New -> Project -> (select the cocos2d v2.x JavaScript template)
   
