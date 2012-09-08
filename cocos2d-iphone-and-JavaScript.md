@@ -74,7 +74,8 @@ JavaScript is used as a scripting language. It could have been Python, Lua or Ru
 ### Can I run my game on the web ?
 
 __YES!__
-You can, and without modifying your JS source code.
+
+You can run it on a Web browser without modifying your JS source code.
 
 What you have to do is to switch the game engine. Instead of using cocos2d-iphone + JS, you have to use 
 [cocos2d-html5](http://www.cocos2d-html5.org). Your game will run on the web WITHOUT changing a single line of code!
