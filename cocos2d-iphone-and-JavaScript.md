@@ -10,7 +10,7 @@ That means that you can create cocos2d-iphone games in JS. You can call the coco
 
 ## How to install it ?
 
-  1. Download cocos2d-iphone v2.1
+  1. [Download cocos2d-iphone v2.1](http://www.cocos2d-iphone.org/download)
   2. Install the templates
 
 		$ cd cocos2d-iphone
