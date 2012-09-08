@@ -95,7 +95,7 @@ Although it technically possible to do that, Apple does not allow you to do that
 So, it is useful to do it when you are developing your game, but don't it for production.
 
 ### How does the JS bindings work ?
-cocos2d-iphone + JS uses the [jsbindings](https://github.com/zynga/jsbindings) project.
+cocos2d-iphone + JS uses the [JavaScript Bindings](https://github.com/zynga/jsbindings#readme) project.
 Please, read its documentation to understand the internals and how to generate JS bindings for your own project.
 
 ### How does the JS code look like ?
