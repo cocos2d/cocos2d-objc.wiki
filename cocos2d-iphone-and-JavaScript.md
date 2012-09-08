@@ -48,7 +48,7 @@ These are the projects that have JS bindings:
   * [CocosBuilder](http://www.cocosbuilder.com) Reader
 
 That means that you can create a game cocos2d + chipmunk game using also CocosBuilder as the world editor.
-cocos2d-iphone comes with a sample game called __Watermelon With Me__ that uses cocos2d, chipmunk and Cocos
+cocos2d-iphone comes with a sample game called [Watermelon With Me](https://github.com/cocos2d/cocos2d-iphone/tree/develop-v2/tests/WatermelonWithMe) that uses cocos2d, Chipmunk Physics and Cocos
 Builder.
 
 ## FAQ
