@@ -39,6 +39,12 @@ cocos2d-iphone uses [SpiderMonkey](https://developer.mozilla.org/en-US/docs/Spid
 
 The JS VM is extended to support all the cocos2d-iphone API. So, when you create a `CCSprite` in JS, you are actually creating an Objective-C `CCSprite`. When you create an action in JS, you are actually creating an Objective-C action, when you create a particle system in JS, you are actually creating an Objective-C particle system... and so on.
 
+Basically all the cocos2d-iphone (or Chipmunk) API are going to perform almost at native speed. I don't foresee performance problems there. The possible bottlenecks could be when:
+ 
+  * The garbage collector is run. Workaround: Do not create many JS objects. Reuse as many as possible
+  * Complex main loop code. Workaround: Profile your JS code, and if you can't further optimize it, write the expensive parts in Objective-C and create JS bindings for those functions.
+
+
 ## JS Bound APIs
 
 These are the projects that have JS bindings:
@@ -68,8 +74,8 @@ JavaScript is used as a scripting language. It could have been Python, Lua or Ru
 
 ### Can I run my game on the web ?
 
-YES!
-You can, and without modifying your code.
+__YES!__
+You can, and without modifying your JS source code.
 
 What you have to do is to switch the game engine. Instead of using cocos2d-iphone + JS, you have to use 
 [cocos2d-html5](http://www.cocos2d-html5.org). Your game will run on the web WITHOUT changing a single line of code!
