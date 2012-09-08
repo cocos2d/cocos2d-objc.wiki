@@ -13,8 +13,8 @@ That means that you can create cocos2d-iphone games in JS. You can call the coco
   1. Download cocos2d-iphone v2.1
   2. Install the templates
 
-    $ cd cocos2d-iphone
-    $ ./install-tempaltes.sh -f
+		$ cd cocos2d-iphone
+		$ ./install-tempaltes.sh -f
 
   3. Open Xcode and do Xcode -> File -> New -> Project -> (select the cocos2d v2.x JavaScript template)
   
@@ -38,6 +38,18 @@ The benefits of JavaScript are:
 cocos2d-iphone uses [SpiderMonkey](https://developer.mozilla.org/en-US/docs/SpiderMonkey), the Firefox JS virtual machine (VM), to execute JS code.
 
 The JS VM is extended to support all the cocos2d-iphone API. So, when you create a `CCSprite` in JS, you are actually creating an Objective-C `CCSprite`. When you create an action in JS, you are actually creating an Objective-C action, when you create a particle system in JS, you are actually creating an Objective-C particle system... and so on.
+
+## JS Bound APIs
+
+These are the projects that have JS bindings:
+
+  * cocos2d-iphone
+  * [Chipmunk](http://www.chipmunk-physics.net)
+  * [CocosBuilder](http://www.cocosbuilder.com) Reader
+
+That means that you can create a game cocos2d + chipmunk game using also CocosBuilder as the world editor.
+cocos2d-iphone comes with a sample game called __Watermelon With Me__ that uses cocos2d, chipmunk and Cocos
+Builder.
 
 ## FAQ
 
@@ -85,5 +97,4 @@ So, it is useful to do it when you are developing your game, but don't it for pr
 ### How does the JS bindings work ?
 cocos2d-iphone + JS uses the [jsbindings](https://github.com/zynga/jsbindings) project.
 Please, read its documentation to understand the internals and how to generate JS bindings for your own project.
-
 
