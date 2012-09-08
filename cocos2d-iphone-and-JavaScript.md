@@ -116,3 +116,11 @@ Code copied from [Watermelon With Me](https://github.com/cocos2d/cocos2d-iphone/
     var coin = cc.Sprite.createWithSpriteFrameName("coin01.png");
     this._batch = cc.SpriteBatchNode.createWithTexture( coin.getTexture(), 100 );
     scroll.addChild( this._batch, Z_SPRITES, cc._p(1,1), cc.POINT_ZERO );
+
+### Can I run it on Android ?
+__YES!__
+
+If your game is 100% in JS, then you can run it on Android by using [cocos2d-x + JS](http://www.cocos2d-x.org) instead of cocos2d-iphone + JS.
+
+Another alternative is to use [Apportable](http://apportable.com/). They have successfully ported _Watermelon With Me_ to Android (and in 1 day) with its porting tool.
+
