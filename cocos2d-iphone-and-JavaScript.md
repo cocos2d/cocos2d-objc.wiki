@@ -48,10 +48,10 @@ cocos2d             | iOS: 100%, Android: 90% (*)    | 100%
 CocosBuilder reader | iOS: 100% / Android: 85% (**)  | 0%
 Chipmunk            | 70% (***)                      | 95% (****)
 
-(*): iOS runs 100% by using cocos2d-iphone + JS bindings. cocos2d-x + JS bindings still needs some bug fixing  
-(**): CocosBuilder reader using cocos2d-iphone could run any file format version. cocos2d-x version only supports file format v2 for the moment.  
-(***): Chipmunk JS bindings are using the C API. It needs to use the more JS friendly API used by [Chipmunk-JS](https://github.com/josephg/Chipmunk-js) project.  
-(****): Chipmunk-JS seems to work pretty well, but we have not done comprehensive test yet.  
+(\*): iOS runs 100% by using cocos2d-iphone + JS bindings. cocos2d-x + JS bindings still needs some bug fixing  
+(\*\*): CocosBuilder reader using cocos2d-iphone could run any file format version. cocos2d-x version only supports file format v2 for the moment.  
+(\*\*\*): Chipmunk JS bindings are using the C API. It needs to use the more JS friendly API used by [Chipmunk-JS](https://github.com/josephg/Chipmunk-js) project.  
+(\*\*\*\*): Chipmunk-JS seems to work pretty well, but we have not done comprehensive test yet.  
 
 ## How to install it ?
 
