@@ -34,10 +34,11 @@ There 2 big platforms:
     * game engine: [cocos2d-html5](http://www.cocos2d-html5.org)
     * physics engine: [chipmunk JS](https://github.com/josephg/Chipmunk-js)
 
+![cocos2d JS](https://lh3.googleusercontent.com/-Ie0uyYWfj3w/UE5ttD-EC7I/AAAAAAAApBw/Oi7cN8p2DNg/s800/cocos2d-js-bindings.png) ![Chipmunk JS](https://lh4.googleusercontent.com/-hgq15ef75QI/UE5ttVtImfI/AAAAAAAApB4/bBe0XYwkWF8/s800/chipmunk-js-bindings.png)
+
 And if you take a look at the cocos2d-html5 API and the cocos2d-iphone + JS API, you will notice that it is exactly the same API.
 
-And we are doing the same for Chipmunk. Currently the Chipmunk+JS and the Chipmunk + JS Bindings are not the same. We are working on that.
-
+We are doing the same for Chipmunk. Currently the Chipmunk+JS and the Chipmunk + JS Bindings are not the same. We are working on that.
 
 ## How to install it ?
 
