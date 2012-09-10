@@ -3,10 +3,41 @@
 ## Introduction
 
 Since v2.1, [cocos2d-iphone](http://www.cocos2d-iphone.org) comes with JavaScript (JS) as a scripting language.
-That means that you can create cocos2d-iphone games in JS. You can call the cocos2d-iphone API from JS, also you receive callbacks in JS.
+That means that you can create cocos2d-iphone games in JS. You can call the cocos2d-iphone API from JS, and also you receive callbacks in JS.
 
   * You can create `CCSprite`, `CCLayer`, `CCMenu`, `CCParticleSystem`, etc... from JS
   * You can even receive callbacks from cocos2d-iphone like `onEnter`, `onExit`, scheduled selectors in your JS code
+
+## Vision
+
+But this is only one of the components of a bigger plan.
+cocos2d currently is _A fast, easy to use, free, and community supported 2D game engine_.
+What we want to do is go redefine it as: _A fast, easy to use, free, **multi platform**, and community supported 2D game **framework**_.
+
+By multi platform, we mean:
+  * Write once, run it on the supported platforms. The common language is _JavaScript_
+  * The supported platforms are: Mobile (_iOS_ and _Android_ ), and Web browsers (**no** plugins are required)
+
+By framework, we mean:
+  * An integrated framework for building 2D games:
+    * Game engine: _cocos2d_
+    * Physics Engine: _chipmunk_
+    * World Editor: _CocosBuilder_
+
+### How are we doing it ?
+
+There 2 big platforms:
+  * Mobile: Code runs on top of native engines with JavaScript bindings
+    * game engine: [cocos2d-iphone](http://www.cocos2d-iphone.org/) or [cocos2d-x](http://www.cocos2d-x.org) 
+    * physics engine: [Chipmunk](http://chipmunk-physics.net)
+  * Web Browsers: Code runs on top of 100% JavaScript engines:
+    * game engine: [cocos2d-html5](http://www.cocos2d-html5.org)
+    * physics engine: [chipmunk JS](https://github.com/josephg/Chipmunk-js)
+
+And if you take a look at the cocos2d-html5 API and the cocos2d-iphone + JS API, you will notice that it is exactly the same API.
+
+And we are doing the same for Chipmunk. Currently the Chipmunk+JS and the Chipmunk + JS Bindings are not the same. We are working on that.
+
 
 ## How to install it ?
 
@@ -124,4 +155,3 @@ __YES!__
 If your game is 100% in JS, then you can run it on Android by using [cocos2d-x + JS](http://www.cocos2d-x.org) instead of cocos2d-iphone + JS.
 
 Another alternative is to use [Apportable](http://apportable.com/). They have successfully ported _Watermelon With Me_ to Android (and in 1 day) with its porting tool.
-
