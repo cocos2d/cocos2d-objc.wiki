@@ -21,24 +21,24 @@ By multi platform, we mean:
 By framework, we mean:
   * An integrated framework for building 2D games:
     * Game engine: _cocos2d_
-    * Physics Engine: _chipmunk_
+    * Physics Engine: _Chipmunk_
     * World Editor: _CocosBuilder_
 
 ### How are we doing it ?
 
 There 2 big platforms:
-  * **Mobile**: Code runs on top of native engines with JavaScript bindings
+  * Mobile: Code runs on top of native engines with JavaScript bindings
     * game engine: [cocos2d-iphone](http://www.cocos2d-iphone.org/) or [cocos2d-x](http://www.cocos2d-x.org) 
     * physics engine: [Chipmunk](http://chipmunk-physics.net)
-  * **Web Browsers**: Code runs on top of 100% JavaScript engines:
+  * Web Browsers: Code runs on top of 100% JavaScript engines:
     * game engine: [cocos2d-html5](http://www.cocos2d-html5.org)
     * physics engine: [chipmunk JS](https://github.com/josephg/Chipmunk-js)
 
 ![cocos2d JS](https://lh3.googleusercontent.com/-Ie0uyYWfj3w/UE5ttD-EC7I/AAAAAAAApBw/Oi7cN8p2DNg/s800/cocos2d-js-bindings.png) ![Chipmunk JS](https://lh4.googleusercontent.com/-hgq15ef75QI/UE5ttVtImfI/AAAAAAAApB4/bBe0XYwkWF8/s800/chipmunk-js-bindings.png)
 
-And if you take a look at the cocos2d-html5 API and the cocos2d-iphone + JS API, you will notice that it is exactly the same API.
+The cocos2d-html5 API and the cocos2d-iphone + JS API, are exactly the same API. If you use the cocos2d JS API, your code will run both on Web Browses and Mobile Devices without changing a single line of code.
 
-We are doing the same for Chipmunk. Currently the Chipmunk+JS and the Chipmunk + JS Bindings are not the same. We are working on that.
+As an example, the game [Moon Warriors](http://www.cocos2d-iphone.org/downloads/MoonWarriors/) runs on top of Mobile (_cocos2d-iphone + JS_), and on top of Web Browsers (_cocos2d-html5_) without modifying a single line of code.
 
 ## How to install it ?
 
@@ -49,7 +49,12 @@ We are doing the same for Chipmunk. Currently the Chipmunk+JS and the Chipmunk +
 		$ ./install-templates.sh -f
 
   3. Open Xcode and do Xcode -> File -> New -> Project -> (select the cocos2d v2.x JavaScript template)
-  
+
+This JavaScript template already comes with:
+  * cocos2d-iphone + JS bindings
+  * Chipmunk + JS bindings
+  * CocosBuilder Reader + JS bindings
+
 
 ## Why JavaScript ?
 
@@ -112,7 +117,7 @@ You can run it on a Web browser without modifying your JS source code.
 What you have to do is to switch the game engine. Instead of using cocos2d-iphone + JS, you have to use 
 [cocos2d-html5](http://www.cocos2d-html5.org). Your game will run on the web WITHOUT changing a single line of code!
 
-As an example, the game [Moon Warriors](http://www.cocos2d-iphone.org/downloads/MoonWarriors/) run on top of cocos2d-iphone + JS, and on top of cocos2d-html5 without modifying a single line of code.
+As an example, the game [Moon Warriors](http://www.cocos2d-iphone.org/downloads/MoonWarriors/) runs on top of Mobile (_cocos2d-iphone + JS_), and on top of Web Browsers (_cocos2d-html5_) without modifying a single line of code.
 
 ### Can I run my physics game on the Web too ?
 
