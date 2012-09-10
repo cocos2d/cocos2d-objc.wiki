@@ -27,10 +27,10 @@ By framework, we mean:
 ### How are we doing it ?
 
 There 2 big platforms:
-  * Mobile: Code runs on top of native engines with JavaScript bindings
+  * **Mobile**: Code runs on top of native engines with JavaScript bindings
     * game engine: [cocos2d-iphone](http://www.cocos2d-iphone.org/) or [cocos2d-x](http://www.cocos2d-x.org) 
     * physics engine: [Chipmunk](http://chipmunk-physics.net)
-  * Web Browsers: Code runs on top of 100% JavaScript engines:
+  * **Web Browsers**: Code runs on top of 100% JavaScript engines:
     * game engine: [cocos2d-html5](http://www.cocos2d-html5.org)
     * physics engine: [chipmunk JS](https://github.com/josephg/Chipmunk-js)
 
