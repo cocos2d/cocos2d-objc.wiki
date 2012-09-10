@@ -40,6 +40,19 @@ The cocos2d-html5 API and the cocos2d-iphone + JS API, are exactly the same API.
 
 As an example, the game [Moon Warriors](http://www.cocos2d-iphone.org/downloads/MoonWarriors/) runs on top of Mobile (_cocos2d-iphone + JS_), and on top of Web Browsers (_cocos2d-html5_) without modifying a single line of code.
 
+### Status
+
+                    | Mobile                         | Web
+--------------------|--------------------------------|--------------------
+cocos2d             | iOS: 100%, Android: 90% (*)    | 100%
+CocosBuilder reader | iOS: 100% / Android: 85% (**)  | 0%
+Chipmunk            | 70% (***)                      | 95% (****)
+
+[*]: iOS runs 100% by using cocos2d-iphone + JS bindings. cocos2d-x + JS bindings still needs some bug fixing
+[**]: CocosBuilder reader using cocos2d-iphone could run any file format version. cocos2d-x version only supports file format v2 for the moment.
+[***]: Chipmunk JS bindings are using the C API. It needs to use the more JS friendly API used by [Chipmunk-JS](https://github.com/josephg/Chipmunk-js) project.
+[****]: Chipmunk-JS seems to work pretty well, but we have not done comprehensive test yet.
+
 ## How to install it ?
 
   1. [Download cocos2d-iphone v2.1](http://www.cocos2d-iphone.org/download)
