@@ -66,7 +66,7 @@ This information is only valid for cocos2d-iphone + JS bindings. For information
 
   3. Open Xcode and do Xcode -> File -> New -> Project -> (select the cocos2d v2.x JavaScript template)
 
-The JavaScript template will create an project that has:
+The JavaScript template will create a project that has:
   * cocos2d-iphone + JS bindings
   * Chipmunk + JS bindings
   * CocosBuilder Reader + JS bindings
