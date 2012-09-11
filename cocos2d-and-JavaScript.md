@@ -146,15 +146,16 @@ cocos2d-iphone + JS also supports Chipmunk. So, you can create a physics game in
 Currently the Chipmunk + JS API does not match the [Chipmunk-JS](https://github.com/josephg/Chipmunk-js) API.
 We are working having the same JS API for Chipmunk. Once we have that, your Chipmunk game will be able to run on top of cocos2d-iphone and in a web browser without changing your code.
 
+### And what about Box2d support ?
+
+cocos2d-iphone comes with Box2d since v0.8, and will continue to do so. So you can still use cocos2d-iphone + Box2d in your games with v2.1.
+What v2.1 doesn't have is JavaScript bindings for Box2d. If you create JS bindings for Box2d, which has the exactly same API as the [Box2d-JS](http://box2d-js.sourceforge.net/) project, I will happily integrate it to the main branch.
+
 ### What about CocosBuilder ?
 
 JavaScript bindings for CocosBuilder Reader (the loader) are already part of cocos2d-iphone.  
 We are working on adding also JavaScript support for CocosBuilder (the editor), so you will be able to test, run, modify your game within CocosBuilder (the editor).
 
-### And what about Box2d support ?
-
-cocos2d-iphone comes with Box2d since v0.8, and will continue to do so. So you can still use cocos2d-iphone + Box2d in your games with v2.1.
-What v2.1 doesn't have is JavaScript bindings for Box2d. If you create JS bindings for Box2d, which has the exactly same API as the [Box2d-JS](http://box2d-js.sourceforge.net/) project, I will happily integrate it to the main branch.
 
 ### Does it work on Mac ?
 
