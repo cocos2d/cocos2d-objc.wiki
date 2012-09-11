@@ -199,3 +199,8 @@ __YES!__
 If your game is 100% in JS, then you can run it on Android by using [cocos2d-x + JS](http://www.cocos2d-x.org) instead of cocos2d-iphone + JS.
 
 Another alternative is to use [Apportable](http://apportable.com/). They have successfully ported _Watermelon With Me_ to Android (and in 1 day) with its porting tool.
+
+
+### What about Windows Phone 8 ?
+
+The cocos2d-x team is adding Windows Phone 8 support. Once the port is working, you will be able to run your cocos2d-x + JS game on it.
