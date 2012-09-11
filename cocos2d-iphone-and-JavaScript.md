@@ -55,6 +55,8 @@ Chipmunk            | 70% (***)                      | 95% (****)
 
 ## How to install it ?
 
+This information is only valid for cocos2d-iphone + JS bindings. For information about cocos2d-x + JS bindings, or cocos2d-html5, or Chipmunk-JS, please go to its home pages.
+
   1. [Download cocos2d-iphone v2.1](http://www.cocos2d-iphone.org/download)
   2. Install the templates
 
@@ -63,11 +65,14 @@ Chipmunk            | 70% (***)                      | 95% (****)
 
   3. Open Xcode and do Xcode -> File -> New -> Project -> (select the cocos2d v2.x JavaScript template)
 
-This JavaScript template already comes with:
+The JavaScript template will create an project that has:
   * cocos2d-iphone + JS bindings
   * Chipmunk + JS bindings
   * CocosBuilder Reader + JS bindings
+  * And a simple example in JavaScript in the main.js file
 
+
+***
 
 ## Why JavaScript ?
 
@@ -99,12 +104,14 @@ Builder.
 
 cocos2d-iphone uses [SpiderMonkey](https://developer.mozilla.org/en-US/docs/SpiderMonkey), the Firefox JS virtual machine (VM), to execute JS code.
 
-The JS VM is extended to support all the cocos2d-iphone API. So, when you create a `CCSprite` in JS, you are actually creating an Objective-C `CCSprite`. When you create an action in JS, you are actually creating an Objective-C action, when you create a particle system in JS, you are actually creating an Objective-C particle system... and so on.
+The JS VM is extended to support all the cocos2d-iphone, Chipmunk and CocosBuilder reader APIs. So, when you create a `CCSprite` in JS, you are actually creating an Objective-C `CCSprite`. When you create an action in JS, you are actually creating an Objective-C action, when you create a particle system in JS, you are actually creating an Objective-C particle system... and so on.
 
-Basically all the cocos2d-iphone (or Chipmunk) API are going to perform almost at native speed. I don't foresee performance problems there. The possible bottlenecks could be when:
+This approach is about 10x ~ 20x faster than HTML5 games even when the use accelerators like [directCanvas](http://dev.appmobi.com/index.php?q=content/directcanvas-accelerates-html5-game-performance)
+
+Basically all the cocos2d-iphone, Chipmunk or CocosBuilder reader APIs are going to perform almost at native speed. But you should pay attention to the following scenarios:
  
-  * The garbage collector is run. Workaround: Do not create many JS objects. Reuse as many as possible
-  * Complex main loop code. Workaround: Profile your JS code, and if you can't further optimize it, write the expensive parts in Objective-C and create JS bindings for those functions.
+  * The performance could be slow down while the garbage collector is run. Workaround: Do not create many JS objects. Reuse as many as possible
+  * Having a complex main loop could slow down the performance. Workaround: Profile your JS code, and if you can't further optimize it, write the expensive parts in Objective-C and create JS bindings for those functions.
 
 ## FAQ
 
@@ -119,7 +126,7 @@ No.
 It uses JavaScript only as a scripting language, and not as a "web" context.
 For rendering it uses the same rendering techniques as cocos2d-iphone: OpenGL ES for iOS and OpenGL for OS X.
 
-JavaScript is used as a scripting language. It could have been Python, Lua or Ruby. JavaScript is being used as a simple scripting language. No "web" components are being used.
+JavaScript is used as a scripting language. It could have been Python, Lua or Ruby... but it is JavaScript. JavaScript is being used as a simple scripting language. No "web" components are being used.
 
 ### Can I run my game on the web ?
 
@@ -138,6 +145,15 @@ cocos2d-iphone + JS also supports Chipmunk. So, you can create a physics game in
 Currently the Chipmunk + JS API does not match the [Chipmunk-JS](https://github.com/josephg/Chipmunk-js) API.
 We are working having the same JS API for Chipmunk. Once we have that, your Chipmunk game will be able to run on top of cocos2d-iphone and in a web browser without changing your code.
 
+### What about CocosBuilder ?
+
+JavaScript bindings for CocosBuilder Reader (the loader) are already part of cocos2d-iphone.  
+We are working on adding also JavaScript support for CocosBuilder (the editor), so you will be able to test, run, modify your game within CocosBuilder (the editor).
+
+### Does it work on Mac ?
+
+Yes.  
+It works on OS X as well. 
 
 ### Why would I run the game on top of cocos2d-iphone if it can run on top of cocos2d-html5 ?
 For performance reasons.
