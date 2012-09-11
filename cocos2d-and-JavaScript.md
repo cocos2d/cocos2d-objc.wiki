@@ -157,11 +157,6 @@ JavaScript bindings for CocosBuilder Reader (the loader) are already part of coc
 We are working on adding also JavaScript support for CocosBuilder (the editor), so you will be able to test, run, modify your game within CocosBuilder (the editor).
 
 
-### Does it work on Mac ?
-
-Yes.  
-It works on OS X as well. 
-
 ### Why would I run the game on top of cocos2d-iphone if it can run on top of cocos2d-html5 ?
 For performance reasons.
 cocos2d-iphone + JS runs like 20 times (not 20%) faster than cocos2d-html5 or any other HTML5 game engine.
@@ -173,9 +168,10 @@ Basically for mobile games you should use cocos2d-iphone + JS. And only use coco
 Although it technically possible to do that, Apple does not allow you to do that.
 So, it is useful to do it when you are developing your game, but don't it for production.
 
-### How does the JS bindings work ?
-cocos2d-iphone + JS uses the [JavaScript Bindings](https://github.com/zynga/jsbindings#readme) project.
-Please, read its documentation to understand the internals and how to generate JS bindings for your own project.
+### How can I generate JavaScript bindings for my project ?
+
+The JavaScript Bindings documentation can be found here:
+  * [JavaScript Bindings](https://github.com/zynga/jsbindings#readme) project.
 
 ### How does the JS code look like ?
 
@@ -192,6 +188,12 @@ var coin = cc.Sprite.createWithSpriteFrameName("coin01.png");
 this._batch = cc.SpriteBatchNode.createWithTexture( coin.getTexture(), 100 );
 scroll.addChild( this._batch, Z_SPRITES, cc._p(1,1), cc.POINT_ZERO );
 ```
+
+### Does it work on Mac ?
+
+Yes.  
+It works on OS X as well. Templates for cocos2d OSX + JavaScript are part of cocos2d-iphone v2.1
+
 
 ### Can I run it on Android ?
 __YES!__
