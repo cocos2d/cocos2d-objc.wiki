@@ -107,7 +107,7 @@ cocos2d-iphone uses [SpiderMonkey](https://developer.mozilla.org/en-US/docs/Spid
 
 The JS VM is extended to support all the cocos2d-iphone, Chipmunk and CocosBuilder Reader APIs. So, when you create a `CCSprite` in JS, you are actually creating an Objective-C `CCSprite`. When you create an action in JS, you are actually creating an Objective-C action, when you create a particle system in JS, you are actually creating an Objective-C particle system... and so on.
 
-This approach is about 10x ~ 20x faster than HTML5 games even when the use accelerators like [directCanvas](http://dev.appmobi.com/index.php?q=content/directcanvas-accelerates-html5-game-performance)
+This approach is about 10x ~ 20x faster than HTML5 games even when they use accelerators like [directCanvas](http://dev.appmobi.com/index.php?q=content/directcanvas-accelerates-html5-game-performance)
 
 Basically all the cocos2d-iphone, Chipmunk or CocosBuilder Reader APIs are going to perform almost at native speed. But you should pay attention to the following scenarios:
  
