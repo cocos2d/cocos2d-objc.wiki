@@ -11,8 +11,10 @@ That means that you can create cocos2d-iphone games in JS. You can call the coco
 ## Vision
 
 But this is only one of the components of a bigger plan.
-cocos2d currently is _A fast, easy to use, free, and community supported 2D game engine_.
-What we want to do is go redefine it as: _A fast, easy to use, free, **multi platform**, and community supported 2D game **framework**_.
+cocos2d currently is:
+    _A fast, easy to use, free, and community supported 2D game engine_.
+What we want to do is go redefine it as:
+    _A fast, easy to use, free, **multi platform**, and community supported 2D game **framework**_.
 
 By multi platform, we mean:
   * Write once, run it on the supported platforms. The common language is _JavaScript_
