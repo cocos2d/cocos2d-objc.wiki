@@ -175,15 +175,17 @@ Please, read its documentation to understand the internals and how to generate J
 
 Code copied from [Watermelon With Me](https://github.com/cocos2d/cocos2d-iphone/blob/develop-v2/tests/WatermelonWithMe/watermelon_with_me.js):
 
-    // scrolling Node.. all game objects are children of this node (or one of its subchildre)
-    var scroll = cc.ParallaxNode.create();
-    this.addChild( scroll, Z_SCROLL );
-    this._scrollNode = scroll;
+```js
+// scrolling Node.. all game objects are children of this node (or one of its subchildre)
+var scroll = cc.ParallaxNode.create();
+this.addChild( scroll, Z_SCROLL );
+this._scrollNode = scroll;
 
-    // coin only needed to obtain the texture for the Batch Node
-    var coin = cc.Sprite.createWithSpriteFrameName("coin01.png");
-    this._batch = cc.SpriteBatchNode.createWithTexture( coin.getTexture(), 100 );
-    scroll.addChild( this._batch, Z_SPRITES, cc._p(1,1), cc.POINT_ZERO );
+// coin only needed to obtain the texture for the Batch Node
+var coin = cc.Sprite.createWithSpriteFrameName("coin01.png");
+this._batch = cc.SpriteBatchNode.createWithTexture( coin.getTexture(), 100 );
+scroll.addChild( this._batch, Z_SPRITES, cc._p(1,1), cc.POINT_ZERO );
+```
 
 ### Can I run it on Android ?
 __YES!__
