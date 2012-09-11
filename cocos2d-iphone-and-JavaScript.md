@@ -45,12 +45,13 @@ As an example, the game [Moon Warriors](http://www.cocos2d-iphone.org/downloads/
                     | Mobile                         | Web
 --------------------|--------------------------------|--------------------
 cocos2d             | iOS: 100%, Android: 90% (*)    | 100%
-CocosBuilder reader | iOS: 100% / Android: 85% (**)  | 0%
-Chipmunk            | 70% (***)                      | 95% (****)
+CocosBuilder Reader | iOS: 100% / Android: 85% (**)  | 0% (***)
+Chipmunk            | 70% (****)                      | 95% (*****)
 
 (\*): iOS runs 100% by using cocos2d-iphone + JS bindings. cocos2d-x + JS bindings still needs some bug fixing  
-(\*\*): CocosBuilder reader using cocos2d-iphone could run any file format version. cocos2d-x version only supports file format v2 for the moment.  
+(\*\*): CocosBuilder Reader using cocos2d-iphone could run any file format version. cocos2d-x version only supports file format v2 for the moment.  
 (\*\*\*): Chipmunk JS bindings are using the C API. It needs to use the more JS friendly API used by [Chipmunk-JS](https://github.com/josephg/Chipmunk-js) project.  
+(\*\*\*\*\*): The cocos2d-html5 team is working on CocosBuilder Reader support for cocos2d-html5.  
 (\*\*\*\*): Chipmunk-JS seems to work pretty well, but we have not done comprehensive test yet.  
 
 ## How to install it ?
@@ -104,11 +105,11 @@ Builder.
 
 cocos2d-iphone uses [SpiderMonkey](https://developer.mozilla.org/en-US/docs/SpiderMonkey), the Firefox JS virtual machine (VM), to execute JS code.
 
-The JS VM is extended to support all the cocos2d-iphone, Chipmunk and CocosBuilder reader APIs. So, when you create a `CCSprite` in JS, you are actually creating an Objective-C `CCSprite`. When you create an action in JS, you are actually creating an Objective-C action, when you create a particle system in JS, you are actually creating an Objective-C particle system... and so on.
+The JS VM is extended to support all the cocos2d-iphone, Chipmunk and CocosBuilder Reader APIs. So, when you create a `CCSprite` in JS, you are actually creating an Objective-C `CCSprite`. When you create an action in JS, you are actually creating an Objective-C action, when you create a particle system in JS, you are actually creating an Objective-C particle system... and so on.
 
 This approach is about 10x ~ 20x faster than HTML5 games even when the use accelerators like [directCanvas](http://dev.appmobi.com/index.php?q=content/directcanvas-accelerates-html5-game-performance)
 
-Basically all the cocos2d-iphone, Chipmunk or CocosBuilder reader APIs are going to perform almost at native speed. But you should pay attention to the following scenarios:
+Basically all the cocos2d-iphone, Chipmunk or CocosBuilder Reader APIs are going to perform almost at native speed. But you should pay attention to the following scenarios:
  
   * The performance could be slow down while the garbage collector is run. Workaround: Do not create many JS objects. Reuse as many as possible
   * Having a complex main loop could slow down the performance. Workaround: Profile your JS code, and if you can't further optimize it, write the expensive parts in Objective-C and create JS bindings for those functions.
