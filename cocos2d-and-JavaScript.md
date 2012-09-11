@@ -178,15 +178,21 @@ The JavaScript Bindings documentation can be found here:
 Code copied from [Watermelon With Me](https://github.com/cocos2d/cocos2d-iphone/blob/develop-v2/tests/WatermelonWithMe/watermelon_with_me.js):
 
 ```js
-// scrolling Node.. all game objects are children of this node (or one of its subchildre)
-var scroll = cc.ParallaxNode.create();
-this.addChild( scroll, Z_SCROLL );
-this._scrollNode = scroll;
+// Load node from CocosBuilder
+var node = cc.Reader.load("MainMenu.ccbi", this, winSize);
+this.addChild( node );
 
-// coin only needed to obtain the texture for the Batch Node
-var coin = cc.Sprite.createWithSpriteFrameName("coin01.png");
-this._batch = cc.SpriteBatchNode.createWithTexture( coin.getTexture(), 100 );
-scroll.addChild( this._batch, Z_SPRITES, cc._p(1,1), cc.POINT_ZERO );
+// Obtain title from scene created with CocosBuilder
+var label = node.getChildByTag( TITLE_TAG );
+var o = label.getChildByTag( 8 );
+
+// Run action on Sprite
+var a_delay = cc.DelayTime.create(6);
+var a_tint = cc.TintTo.create( 0.5, 0, 255, 0 );
+var a_rotate = cc.RotateBy.create( 4, 360 );
+var a_rep = cc.Repeat.create( a_rotate, 1000 );
+var a_seq = cc.Sequence.create( a_delay, a_tint, a_delay.copy(), a_rep );
+o.runAction( a_seq );
 ```
 
 ### Does it work on Mac ?
