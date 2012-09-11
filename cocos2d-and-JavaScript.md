@@ -42,7 +42,7 @@ As an example, the game [Moon Warriors](http://www.cocos2d-iphone.org/downloads/
 
 ### Status
 
-                    | Mobile                         | Web
+|                   | Mobile                         | Web
 --------------------|--------------------------------|--------------------
 cocos2d             | iOS: 100%, Android: 90% (*)    | 100%
 CocosBuilder Reader | iOS: 100% / Android: 95% (**)  | 0% (***)
