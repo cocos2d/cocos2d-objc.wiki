@@ -41,6 +41,8 @@ The cocos2d-html5 API and the cocos2d-iphone + JS API, are exactly the same API.
 
 As an example, the game [Moon Warriors](http://www.cocos2d-iphone.org/downloads/MoonWarriors/) runs on top of Mobile (_cocos2d-iphone + JS_), and on top of Web Browsers (_cocos2d-html5_) without modifying a single line of code.
 
+For information about how the JS Bindings are generated, go here: [JS Bindings homepage](https://github.com/zynga/jsbindings#readme)
+
 ### Status
 
 |                   | Mobile                         | Web
