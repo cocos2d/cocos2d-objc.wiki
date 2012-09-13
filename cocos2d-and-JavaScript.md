@@ -2,21 +2,22 @@
 
 ## Introduction
 
-Since v2.1, [cocos2d-iphone](http://www.cocos2d-iphone.org) comes with JavaScript (JS) as a scripting language.
-That means that you can create cocos2d-iphone games in JS. You can call the cocos2d-iphone API from JS, and also you receive callbacks in JS.
+Since v2.1, [cocos2d-iphone](http://www.cocos2d-iphone.org) comes with JavaScript (JS) as a scripting language, meaning __you can create your whole game in JS__:
 
-  * You can create `CCSprite`, `CCLayer`, `CCMenu`, `CCParticleSystem`, etc... from JS
-  * You can even receive callbacks from cocos2d-iphone like `onEnter`, `onExit`, scheduled selectors in your JS code
+  * You can create `CCSprite`, `CCLayer`, `CCMenu`, `CCParticleSystem`, etc... in JS
+  * You can even receive callbacks from cocos2d-iphone or chipmunk like `onEnter`, `onExit`, scheduled selectors, collision callbacks, in JS
+  * You can create the game logic in JS
+  * You can play music and sound effects in JS
+  * You can create Physics games in JS
+  * etc...
 
 ## Vision
 
-But this is only one of the components of a bigger plan.
-cocos2d currently is: _A fast, easy to use, free, and community supported 2D game engine_.  
+Currently cocos2d is: _A fast, easy to use, free, and community supported 2D game engine_.  
 And we want to do is go redefine it as: _A fast, easy to use, free, **multi platform**, and community supported 2D game **framework**_.
 
-By multi platform, we mean:
+By multi platform, we mean iOS and Android in the mobile space and Web Browsers:
   * Write once, run it on the supported platforms. The common language is _JavaScript_
-  * The supported platforms are: Mobile (_iOS_ and _Android_ ), and Web browsers (**no** plugins are required)
 
 By framework, we mean:
   * An integrated framework for building 2D games:
