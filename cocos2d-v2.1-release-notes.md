@@ -18,7 +18,7 @@
 
 ### `CCFileUtils` ###
 
-__Feature add in v2.1-beta4__
+_Feature added in v2.1-beta4_
 
 `CCFileUtils` has the option to search resources in folders, instead of suffixes. By default cocos2d it still uses suffixes.
 
