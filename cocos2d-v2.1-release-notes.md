@@ -33,12 +33,12 @@ CCFileUtils *sharedFileUtils = [CCFileUtils sharedFileUtils];
 
 If you are going to use folders, then you will have to create the following folders:
 
-* resources-iphone5hd (for iphone 5 or newer with retina display enabled )
-* resources-iphone5 (for iphone 5 or newer with retina display disabled )
-* resources-iphonehd (for retina display iphones )
-* resources-iphone  (for non retina-display iphones )
-* resoureces-ipadhd (for iPad with retina display enabled )
-* resoureces-ipad (for iPad with retina display enabled )
+* `resources-iphone5hd` (for iphone 5 or newer with retina display enabled )
+* `resources-iphone5` (for iphone 5 or newer with retina display disabled )
+* `resources-iphonehd` (for retina display iphones )
+* `resources-iphone`  (for non retina-display iphones )
+* `resources-ipadhd` (for iPad with retina display enabled )
+* `resources-ipad` (for iPad with retina display enabled )
 
 
 ### `CCMenuItem` ###
