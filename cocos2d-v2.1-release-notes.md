@@ -25,34 +25,20 @@ cocos2d-iphone comes with JavaScript (JS) as scripting language. This means that
 
 #### Mini FAQ ####
 
-__Q__: Why did you choose JavaScript and not Lua, Python or XXX ?
+* __Q__: Why did you choose JavaScript and not Lua, Python or XXX ?
+* __A__: We chose it is easy to embed, fast, with a small footprint, and it gives us portability to the Web. 
 
-__A__: We chose it is easy to embed, fast, with a small footprint, and it gives us portability to the Web. 
+* __Q__: Where does the JS code run ? in a `UIWebView` ? Does it support CSS or any other Web 
+* __A__: The JS code is executed in a J
 
+* __Q__: Why did you choose [SpiderMonkey](https://developer.mozilla.org/en-US/docs/SpiderMonkey) as the JS virtual machine ?
+* __A__: Actually we first started with JavaScriptCore, and we switched to SpiderMonkey for possible license issues. We are very happy users of SpiderMonkey. The API is easy to understand, works great on iOS and Android, new features are added every 6 weeks, and it is very stable.
 
-__Q__: Where does the JS code run ? in a `UIWebView` ? Does it support CSS or any other Web 
+* __Q__: I want to learn more about the internals of the JS bindings. From where can I learn more ?
+* __A__: From here: [jsbindings internals](https://github.com/zynga/jsbindings#readme)
 
-__A__: The JS code is executed in a J
-
-
-__Q__: Why did you choose [SpiderMonkey](https://developer.mozilla.org/en-US/docs/SpiderMonkey) as the JS virtual machine ?
-
-__A__: Actually we first started with JavaScriptCore, and we switched to SpiderMonkey for possible license issues. We are very happy users of SpiderMonkey. The API is easy to understand, works great on iOS and Android, new features are added every 6 weeks, and it is very stable.
-
-
-__Q__: I want to learn more about the internals of the JS bindings. From where can I learn more ?
-
-__A__: From here: [jsbindings internals](https://github.com/zynga/jsbindings#readme)
-
-
-__Q__: From where can I learn more about JS ?
-
-__A__: JS is a very popular language, so you can learn JS from any JS book.
-
-
-__Q__: I am not interested in JS at all, can I remove it from cocos2d ?
-
-__A__: JS is an __optional__ feature. It will only be included in your game if you create your game from the _cocos2d with JavaScript_ template.
+* __Q__: I am not interested in JS at all, can I remove it from cocos2d ?
+* __A__: JS is an __optional__ feature. It will only be included in your game if you create your game from the _cocos2d with JavaScript_ template.
 
 
 ### `CCFileUtils` ###
