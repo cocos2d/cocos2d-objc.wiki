@@ -14,16 +14,14 @@
 * Supports PVR v3 file format
 
 
-## Features in detail ##
-
-### JavaScript Bindings ###
+## JavaScript Bindings ##
 
 _Feature added in v2.1-beta1, and further improved in the remaining betas_
 
 cocos2d-iphone comes with JavaScript (JS) as scripting language. This means that you can use JS in your game. You can develop all your game in JS, only part of it in JS, or just nothing.
 
 
-#### Mini FAQ ####
+### Mini FAQ ###
 
 __Q__: Why did you choose JavaScript and not Lua, Python or XXX ?  
 __A__: We chose it is easy to embed, fast, with a small footprint, and it gives us portability to the Web.
@@ -41,11 +39,11 @@ __Q__: I am not interested in JS at all, can I remove it from cocos2d ?
 __A__: JS is an __optional__ feature. It will only be included in your game if you create your game from the _cocos2d with JavaScript_ template.
 
 
-### Improved `CCFileUtils` ###
+## Improved `CCFileUtils` ##
 
 _Features added in v2.1-beta4_
 
-#### Resources folders ####
+### Resources folders ###
 `CCFileUtils` has the option to search resources in folders, instead of suffixes. By default cocos2d it still uses suffixes.
 
 To enable the "search in folders" functionality, you have to do this:
@@ -80,7 +78,7 @@ To search for iPhone resources if you are on an iPad is, you have to do:
 [fileutils setEnableFallbackSuffixes:YES];
 ```
 
-#### iPhone 5 support ####
+### iPhone 5 support ###
 
 The suffixes for iPhone 5 are:
 * `-widehd`, iPhone 5 retina display resources (will be changed to `-iphone5hd` in the next beta)
@@ -90,7 +88,7 @@ The folders for iPhone 5 are:
 * `resources-iphone5hd`, for iPhone5 retina resources
 * `resources-iphone5`, for iPhone5 non-retina resources
 
-#### Changing the suffixes or directories in runtime ####
+### Changing the suffixes or directories in runtime ###
 
 If you want to change the default suffixes, or default folder names, you can do it in runtime with these new APIs:
 
@@ -111,7 +109,7 @@ Or that you want to use the ipad resource folder for your Mac game:
 ```
 
 
-#### Resolution independent resources ####
+### Resolution independent resources ###
 
 A new API was added to search for resolution-independent resources, such as sounds files.
 ```objective-c
@@ -124,10 +122,19 @@ NSString *fullpath = [fileutils fullPathFromRelativePathIgnoringResolutions:@"ba
 ```
 
 
-### `CCMenuItem` ###
+## `CCClipNode` ##
 
 TODO
 
-### OpenGL ES 2.0 ###
+## `CCRenderTexture` ##
+
+TODO
+
+
+## `CCMenuItem` ##
+
+TODO
+
+## OpenGL ES 2.0 ##
 
 TODO
