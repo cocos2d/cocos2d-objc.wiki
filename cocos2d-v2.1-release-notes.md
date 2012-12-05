@@ -44,7 +44,7 @@ cocos2d-iphone comes with JavaScript (JS) as scripting language. This means that
 * __A__: JS is an __optional__ feature. It will only be included in your game if you create your game from the _cocos2d with JavaScript_ template.
 
 
-### `CCFileUtils` ###
+### Improved `CCFileUtils` ###
 
 _Features added in v2.1-beta4_
 
