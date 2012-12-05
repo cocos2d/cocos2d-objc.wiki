@@ -26,6 +26,13 @@ cocos2d-iphone comes with JavaScript (JS) as scripting language. This means that
 __Q__: Why did you choose JavaScript and not Lua, Python or XXX ?  
 __A__: We chose it because it is easy to embed, fast, with a small footprint, and it gives us portability to the Web.
 
+__Q__: What do you mean by __portability to the web__ ?  
+__A__: It means that you can run your code on any web browser. We ported the cocos2d JS API and the Chipmunk JS API to the Web ( [cocos2d-html5](http://www.cocos2d-html5.org) and [Chipmunk-JS](https://github.com/josephg/Chipmunk-js) ), and to Android as well with [cocos2d-x](http://www.cocos2d-x.org) . So if you develop your game using our JS API, you can run your game on Web and on Android without additional development costs. As a proof of it, here are 4 demos than run on iOS, Android and Web:
+* [Watermelon With Me](http://www.cocos2d-iphone.org/t/js-tests/games/WatermelonWithMe/)
+* [CocosDragon](http://www.cocos2d-iphone.org/t/js-tests/games/CocosDragonJS/Published%20files%20HTML5/)
+* [Moon Warriors](http://www.cocos2d-iphone.org/t/js-tests/games/MoonWarriors/)
+* [cocos2d tests](http://www.cocos2d-iphone.org/t/js-tests/tests/)
+
 __Q__: Where does the JS code run ? in a `UIWebView` ? Does it support CSS / HTML5 ?  
 __A__: The JS code is executed in the JS virtual machine that is bundled with cocos2d: SpiderMonkey. No calls to `UIWebView` are generated. And CSS, HTML or any other browser specific feature are not supported. It is worth noting that JavaScript is a subset of the HTML standard. We only support JavaScript, not the whole HTML standard.
 
