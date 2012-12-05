@@ -12,7 +12,7 @@
 * Supports PVR v3 file format
 * 
 
-## API Changes ##
+## Features in detail ##
 
 ### `CCFileUtils` ###
 
