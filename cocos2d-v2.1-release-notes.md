@@ -28,14 +28,17 @@ cocos2d-iphone comes with JavaScript (JS) as scripting language. This means that
 * __Q__: Why did you choose JavaScript and not Lua, Python or XXX ?
 * __A__: We chose it is easy to embed, fast, with a small footprint, and it gives us portability to the Web. 
 
-* __Q__: Where does the JS code run ? in a `UIWebView` ? Does it support CSS or any other Web 
-* __A__: The JS code is executed in a J
+
+* __Q__: Where does the JS code run ? in a `UIWebView` ? Does it support CSS or any other Web feature ?
+* __A__: The JS code is executed in a JS virtual machine.
 
 * __Q__: Why did you choose [SpiderMonkey](https://developer.mozilla.org/en-US/docs/SpiderMonkey) as the JS virtual machine ?
 * __A__: Actually we first started with JavaScriptCore, and we switched to SpiderMonkey for possible license issues. We are very happy users of SpiderMonkey. The API is easy to understand, works great on iOS and Android, new features are added every 6 weeks, and it is very stable.
 
+
 * __Q__: I want to learn more about the internals of the JS bindings. From where can I learn more ?
 * __A__: From here: [jsbindings internals](https://github.com/zynga/jsbindings#readme)
+
 
 * __Q__: I am not interested in JS at all, can I remove it from cocos2d ?
 * __A__: JS is an __optional__ feature. It will only be included in your game if you create your game from the _cocos2d with JavaScript_ template.
@@ -83,12 +86,33 @@ To search for iPhone resources if you are on an iPad is, you have to do:
 #### iPhone 5 support ####
 
 The suffixes for iPhone 5 are:
-* `-widehd`, iPhone 5 retina display resources
-* `-wide`, iPhone 5 non-retina display resources
+* `-widehd`, iPhone 5 retina display resources (will be changed to `-iphone5hd` in the next beta)
+* `-wide`, iPhone 5 non-retina display resources (will be changed to `-iphone5` in the next beta)
 
 The folders for iPhone 5 are:
 * `resources-iphone5hd`, for iPhone5 retina resources
 * `resources-iphone5`, for iPhone5 non-retina resources
+
+#### Changing the suffixes or directories in runtime ####
+
+If you want to change the default suffixes, or default folder names, you can do it in runtime with these new APIs:
+
+```objective-c
+// CCFileUtils 
+@property (nonatomic, copy) NSMutableDictionary *directoriesDict;
+@property (nonatomic, copy) NSMutableDictionary *suffixesDict;
+```
+
+Let's say that you want to change the suffixes for iPhone 5 for "-568h".
+```objective-c
+[[fileutils suffixesDict] setObject:@"-568h" forKey:kCCFileUtilsiPhone5HD];
+```
+
+Or that you want to use the ipad resource folder for your Mac game:
+```objective-c
+[[fileutils directoriesDict] setObject:@"resources-ipad" forKey:kCCFileUtilsMac];
+```
+
 
 #### Resolution independent resources ####
 
@@ -101,6 +125,7 @@ example:
 ```objective-c
 NSString *fullpath = [fileutils fullPathFromRelativePathIgnoringResolutions:@"background_music.mp3"];
 ```
+
 
 ### `CCMenuItem` ###
 
