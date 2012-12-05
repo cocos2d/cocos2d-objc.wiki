@@ -3,7 +3,9 @@
 * Includes cocos2d and Chipmunk JavaScript bindings. Compatible with Chipmunk-JS and cocos2d-html5.
 * Better integration with physics engines with `CCPhysicsSprite` and `CCPhysicsDebugNode`
 * Better way to draw primitives by using `CCDrawNode`
-* Improved `CCFileUtils`
+* Improved `CCFileUtils`:
+  * Support for iPhone 5 resources
+  * Option to search on folders instead of using suffixes
 * New `CCClippingNode`
 * Gestures support for OS X
 * Autorendering support in `CCRenderTexture`
@@ -16,8 +18,9 @@
 
 ### `CCFileUtils` ###
 
-Since v2.1-beta4, cocos2d can also search files in folders, based on the current device.
-Be default cocos2d it still uses suffixes.
+__Feature add in v2.1-beta4__
+
+`CCFileUtils` has the option to search resources in folders, instead of suffixes. By default cocos2d it still uses suffixes.
 
 To enable the "search in folders" functionality, you have to do this:
 
@@ -42,14 +45,22 @@ If you are going to use folders, then you will have to create at least one of th
 * `resources-mac` (for OS X resources)
 * `resources-machd` (for OS X retina resources. N/A yet)
 
-The new API to search for iPhone resources if you are on an iPad is:
+To search for iPhone resources if you are on an iPad is, you have to do:
 ```objective-c
+// New API
 [fileutils setEnableiPhoneResourcesOniPad:YES];
 
 // The old way to do it (deprecated, and will be removed in the near future) was:
 [fileutils setEnableFallbackSuffixes:YES];
 ```
 
+#### iPhone5 suffix ####
+
+The suffixes for iPhone 5 are:
+* `-wide` : iPhone 5 non-retina display resources
+* `-widehd` : iPhone 5 retina display resources
+
+How
 ### `CCMenuItem` ###
 
 TODO
