@@ -26,11 +26,10 @@ cocos2d-iphone comes with JavaScript (JS) as scripting language. This means that
 #### Mini FAQ ####
 
 * __Q__: Why did you choose JavaScript and not Lua, Python or XXX ?
-* __A__: We chose it is easy to embed, fast, with a small footprint, and it gives us portability to the Web. 
-
+__A__: We chose it is easy to embed, fast, with a small footprint, and it gives us portability to the Web. 
 
 * __Q__: Where does the JS code run ? in a `UIWebView` ? Does it support CSS or any other Web feature ?
-* __A__: The JS code is executed in a JS virtual machine.
+__A__: The JS code is executed in a JS virtual machine.
 
 * __Q__: Why did you choose [SpiderMonkey](https://developer.mozilla.org/en-US/docs/SpiderMonkey) as the JS virtual machine ?
 * __A__: Actually we first started with JavaScriptCore, and we switched to SpiderMonkey for possible license issues. We are very happy users of SpiderMonkey. The API is easy to understand, works great on iOS and Android, new features are added every 6 weeks, and it is very stable.
