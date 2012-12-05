@@ -24,7 +24,7 @@ cocos2d-iphone comes with JavaScript (JS) as scripting language. This means that
 ### Mini FAQ ###
 
 __Q__: Why did you choose JavaScript and not Lua, Python or XXX ?  
-__A__: We chose it is easy to embed, fast, with a small footprint, and it gives us portability to the Web.
+__A__: We chose it because it is easy to embed, fast, with a small footprint, and it gives us portability to the Web.
 
 __Q__: Where does the JS code run ? in a `UIWebView` ? Does it support CSS / HTML5 ?  
 __A__: The JS code is executed in the JS virtual machine that is bundled with cocos2d: SpiderMonkey. No calls to `UIWebView` are generated. And CSS, HTML or any other browser specific feature are not supported. It is worth noting that JavaScript is a subset of the HTML standard. We only support JavaScript, not the whole HTML standard.
