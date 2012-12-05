@@ -31,14 +31,16 @@ CCFileUtils *sharedFileUtils = [CCFileUtils sharedFileUtils];
 [sharedFileUtils setSearchMode:kCCFileUtilsSearchSuffix];
 ```
 
-If you are going to use folders, then you will have to create the following folders:
+If you are going to use folders, then you will have to create at least one of the following folders:
 
-* `resources-iphone5hd` (for iphone 5 or newer with retina display enabled )
-* `resources-iphone5` (for iphone 5 or newer with retina display disabled )
-* `resources-iphonehd` (for retina display iphones )
-* `resources-iphone`  (for non retina-display iphones )
-* `resources-ipadhd` (for iPad with retina display enabled )
-* `resources-ipad` (for iPad with retina display enabled )
+* `resources-iphone5hd` (for iPhone 5 retina resources )
+* `resources-iphone5` (for iPhone 5 non-retina resources )
+* `resources-iphonehd` (for iPhone retina resources )
+* `resources-iphone`  (for iPhone non-retina resources )
+* `resources-ipadhd` (for iPad retina resources )
+* `resources-ipad` (for iPad non-retina resources )
+* `resources-mac` (for OS X resources)
+* `resources-machd` (for OS X retina resources. N/A yet)
 
 
 ### `CCMenuItem` ###
