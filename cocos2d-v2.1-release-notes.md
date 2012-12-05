@@ -122,7 +122,7 @@ NSString *fullpath = [fileutils fullPathFromRelativePathIgnoringResolutions:@"ba
 ```
 
 
-## `CCClipNode` ##
+## `CCClipingNode` ##
 
 TODO
 
