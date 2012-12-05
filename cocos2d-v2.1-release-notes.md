@@ -16,7 +16,30 @@
 
 ### `CCFileUtils` ###
 
-TODO
+Since v2.1-beta4, cocos2d can also search files in folders, based on the current device.
+Be default cocos2d it still uses suffixes.
+
+To enable the "search in folders" functionality, you have to do this:
+
+```obj-c
+CCFileUtils *sharedFileUtils = [CCFileUtils sharedFileUtils];
+
+// Search in directories
+[sharedFileUtils setSearchMode:kCCFileUtilsSearchDirectory];
+
+// or search with suffixes (default mode)
+[sharedFileUtils setSearchMode:kCCFileUtilsSearchSuffix];
+```
+
+If you are going to use folders, then you will have to create the following folders:
+
+* resources-iphone5hd (for iphone 5 or newer with retina display enabled )
+* resources-iphone5 (for iphone 5 or newer with retina display disabled )
+* resources-iphonehd (for retina display iphones )
+* resources-iphone  (for non retina-display iphones )
+* resoureces-ipadhd (for iPad with retina display enabled )
+* resoureces-ipad (for iPad with retina display enabled )
+
 
 ### `CCMenuItem` ###
 
