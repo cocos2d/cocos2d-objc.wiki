@@ -1,4 +1,4 @@
-== v2.1 new features ==
+## v2.1 new features ##
 
 * Includes cocos2d and Chipmunk JavaScript bindings. Compatible with Chipmunk-JS and cocos2d-html5.
 * Better integration with physics engines with `CCPhysicsSprite` and `CCPhysicsDebugNode`
@@ -10,7 +10,18 @@
 * `CCScheduler` can also schedule blocks 
 * Better OpenGL ES 2.0 code
 * Supports PVR v3 file format
+* 
 
-== API Changes ==
+## API Changes ##
 
+### `CCFileUtils` ###
 
+TODO
+
+### `CCMenuItem` ###
+
+TODO
+
+### OpenGL ES 2.0 ###
+
+TODO
