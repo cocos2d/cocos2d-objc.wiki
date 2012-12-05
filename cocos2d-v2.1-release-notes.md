@@ -18,8 +18,9 @@
 
 ### `CCFileUtils` ###
 
-_Feature added in v2.1-beta4_
+_Features added in v2.1-beta4_
 
+#### Resources folders ####
 `CCFileUtils` has the option to search resources in folders, instead of suffixes. By default cocos2d it still uses suffixes.
 
 To enable the "search in folders" functionality, you have to do this:
@@ -54,13 +55,28 @@ To search for iPhone resources if you are on an iPad is, you have to do:
 [fileutils setEnableFallbackSuffixes:YES];
 ```
 
-#### iPhone5 suffix ####
+#### iPhone 5 support ####
 
 The suffixes for iPhone 5 are:
-* `-wide` : iPhone 5 non-retina display resources
-* `-widehd` : iPhone 5 retina display resources
+* `-widehd`, iPhone 5 retina display resources
+* `-wide`, iPhone 5 non-retina display resources
 
-How
+The folders for iPhone 5 are:
+* `resources-iphone5hd`, for iPhone5 retina resources
+* `resources-iphone5`, for iPhone5 non-retina resources
+
+#### Resolution independent resources ####
+
+A new API was added to search for resolution-independent resources, such as sounds files.
+```objective-c
+-(NSString*) fullPathFromRelativePathIgnoringResolutions:(NSString*)relPath;
+```
+
+example:
+```objective-c
+NSString *fullpath = [fileutils fullPathFromRelativePathIgnoringResolutions:@"background_music.mp3"];
+```
+
 ### `CCMenuItem` ###
 
 TODO
