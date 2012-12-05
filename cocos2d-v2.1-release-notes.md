@@ -42,6 +42,13 @@ If you are going to use folders, then you will have to create at least one of th
 * `resources-mac` (for OS X resources)
 * `resources-machd` (for OS X retina resources. N/A yet)
 
+The new API to search for iPhone resources if you are on an iPad is:
+```obj-c
+[fileutils setEnableiPhoneResourcesOniPad:YES];
+
+// The old way to do it (deprecated, and will be removed in the near future) was:
+[fileutils setEnableFallbackSuffixes:YES];
+```
 
 ### `CCMenuItem` ###
 
