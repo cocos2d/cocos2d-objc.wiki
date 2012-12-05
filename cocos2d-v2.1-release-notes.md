@@ -126,7 +126,7 @@ NSString *fullpath = [fileutils fullPathFromRelativePathIgnoringResolutions:@"ba
 
 TODO
 
-## `CCRenderTexture` ##
+## `CCDrawNode` ##
 
 TODO
 
@@ -135,6 +135,16 @@ TODO
 
 TODO
 
+## `CCRenderTexture` ##
+
+TODO
+
+
+
 ## OpenGL ES 2.0 ##
+
+TODO
+
+## Improved Physics Integration ##
 
 TODO
