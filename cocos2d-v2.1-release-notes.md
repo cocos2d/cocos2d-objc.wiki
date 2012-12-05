@@ -12,7 +12,7 @@
 * `CCScheduler` can also schedule blocks 
 * Better OpenGL ES 2.0 code
 * Supports PVR v3 file format
-* 
+
 
 ## Features in detail ##
 
