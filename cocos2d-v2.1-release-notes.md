@@ -39,8 +39,10 @@ __A__: The JS code is executed in the JS virtual machine that is bundled with co
 __Q__: Why did you choose [SpiderMonkey](https://developer.mozilla.org/en-US/docs/SpiderMonkey) as the JS virtual machine ?  
 __A__: Actually we first started with JavaScriptCore, and we switched to SpiderMonkey for possible license issues. We are very happy users of SpiderMonkey. The API is easy to understand, works great on iOS and Android, new features are added every 6 weeks, and it is very stable.
 
-__Q__: I want to learn more about the internals of the JS bindings. From where can I learn more ?  
-__A__: From here: [jsbindings internals](https://github.com/zynga/jsbindings#readme)
+__Q__: I want to learn more about the cocos2d and JS bindings. Do you have more info ?  
+__A__: Yes, try these links:
+* [Introduction to cocos2d and JS](https://github.com/cocos2d/cocos2d-iphone/wiki/cocos2d-and-JavaScript)
+* [JS Bindings internals](https://github.com/zynga/jsbindings#readme)
 
 __Q__: I am not interested in JS at all, can I remove it from cocos2d ?  
 __A__: JS is an __optional__ feature. It will only be included in your game if you create your game from the _cocos2d with JavaScript_ template.
