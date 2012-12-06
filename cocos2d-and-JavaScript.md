@@ -80,7 +80,7 @@ The JavaScript template will create a project that has:
 
 ***
 
-## Why JavaScript ?
+## Why JavaScript ? ##
 
 The benefits of a scripting language are:
 
@@ -94,7 +94,7 @@ The benefits of JavaScript are:
   * Familiar language
   * You can port you mobile games to the Web... for free!
 
-## JS Bound APIs
+## JS Bound APIs ##
 
 These are the projects that have JS bindings:
 
@@ -106,7 +106,7 @@ That means that you can create a game cocos2d + chipmunk game using also CocosBu
 cocos2d-iphone comes with a sample game called [Watermelon With Me](https://github.com/cocos2d/cocos2d-iphone/tree/develop-v2/tests/WatermelonWithMe) that uses cocos2d, Chipmunk Physics and Cocos
 Builder.
 
-## Performance of JavaScript
+## Performance of JavaScript ##
 
 cocos2d-iphone uses [SpiderMonkey](https://developer.mozilla.org/en-US/docs/SpiderMonkey), the Firefox JS virtual machine (VM), to execute JS code.
 
@@ -143,13 +143,16 @@ You can run it on a Web browser without modifying your JS source code.
 What you have to do is to switch the game engine. Instead of using cocos2d-iphone + JS, you have to use 
 [cocos2d-html5](http://www.cocos2d-html5.org). Your game will run on the web WITHOUT changing a single line of code!
 
-As an example, the game [Moon Warriors](http://www.cocos2d-iphone.org/downloads/MoonWarriors/) runs on top of Mobile (_cocos2d-iphone + JS_), and on top of Web Browsers (_cocos2d-html5_) without modifying a single line of code.
+As an example, we have these 4 demos that run on cocos2d-iphone, cocos2d-x and cocos2d-html5. Try the web version from here:
+* [Watermelon With Me](http://www.cocos2d-iphone.org/t/js-tests/games/WatermelonWithMe/)
+* [CocosDragon](http://www.cocos2d-iphone.org/t/js-tests/games/CocosDragonJS/Published%20files%20HTML5/)
+* [Moon Warriors](http://www.cocos2d-iphone.org/t/js-tests/games/MoonWarriors/)
+* [cocos2d tests](http://www.cocos2d-iphone.org/t/js-tests/tests/)
 
 ### Can I run my physics game on the Web too ?
 
-cocos2d-iphone + JS also supports Chipmunk. So, you can create a physics game in JS too by using Chipmunk.
-Currently the Chipmunk + JS API does not match the [Chipmunk-JS](https://github.com/josephg/Chipmunk-js) API.
-We are working having the same JS API for Chipmunk. Once we have that, your Chipmunk game will be able to run on top of cocos2d-iphone and in a web browser without changing your code.
+Yes, _Watermelon with Me_ is a physics game. It uses [Chipmunk-JS](https://github.com/josephg/Chipmunk-js) for the web.
+* [Play Watermelon With Me](http://www.cocos2d-iphone.org/t/js-tests/games/WatermelonWithMe/)
 
 ### And what about Box2d support ?
 
@@ -158,8 +161,7 @@ What v2.1 doesn't have is JavaScript bindings for Box2d. If you create JS bindin
 
 ### What about CocosBuilder ?
 
-JavaScript bindings for CocosBuilder Reader (the loader) are already part of cocos2d-iphone.  
-We are working on adding also JavaScript support for CocosBuilder (the editor), so you will be able to test, run, modify your game within CocosBuilder (the editor).
+JavaScript bindings for CocosBuilder Reader (the loader) are already part of cocos2d-iphone, cocos2d-html5 and cocos2d-x. 
 
 
 ### Why would I run the game on top of cocos2d-iphone if it can run on top of cocos2d-html5 ?
@@ -184,7 +186,7 @@ Code copied from [Watermelon With Me](https://github.com/cocos2d/cocos2d-iphone/
 
 ```js
 // Load node from CocosBuilder
-var node = cc.Reader.load("MainMenu.ccbi", this, winSize);
+var node = cc.BuilderReader.load("MainMenu.ccbi", this, winSize);
 this.addChild( node );
 
 // Obtain title from scene created with CocosBuilder
@@ -210,9 +212,6 @@ It works on OS X as well. Templates for cocos2d OSX + JavaScript are part of coc
 __YES!__
 
 If your game is 100% in JS, then you can run it on Android by using [cocos2d-x + JS](http://www.cocos2d-x.org) instead of cocos2d-iphone + JS.
-
-Another alternative is to use [Apportable](http://apportable.com/). They have successfully ported _Watermelon With Me_ to Android (and in 1 day) with its porting tool.
-
 
 ### What about Windows Phone 8 ?
 
