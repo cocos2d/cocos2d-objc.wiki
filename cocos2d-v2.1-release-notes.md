@@ -118,6 +118,15 @@ Or that you want to use the ipad resource folder for your Mac game:
 ```
 
 
+### Search Paths ###
+
+Another new feature of `CCFileUtils` is that you can specify new search paths for your assets. By default, the only search path is `""` (current directory), but you can specify additional paths. 
+Let's say that you want to move some of your resources under the `"res"`, others in `"res/sounds"`, and others have it in the default folder. What you have to do is:
+```objective-c
+// Search first in "res", then in "res/sounds", and finally in ""
+[fileutils setSearchPath: @[ @"res", @"res/sounds", kCCFileUtilsDefaultSearchPath ] ];
+```
+
 ### Resolution independent resources ###
 
 A new API was added to search for resolution-independent resources, such as sounds files.
@@ -129,7 +138,6 @@ example:
 ```objective-c
 NSString *fullpath = [fileutils fullPathFromRelativePathIgnoringResolutions:@"background_music.mp3"];
 ```
-
 
 ## `CCClippingNode` ##
 
