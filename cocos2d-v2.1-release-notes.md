@@ -150,6 +150,9 @@ TODO
 
 ## `CCMenuItem` ##
 
+_Feature added in v2.1-beta4. In beta4 `releaseBlockAtCleanup` was disabled, but in rc0 it will be enabled again._
+
+
 cocos2d supports blocks in `CCMenuItem` objects. Since it is very easy create circular references, a feature (bug) was introduced in v2.0: the block will be released at `cleanup` time.
 
 This "feature" helps users to prevent circular references. It also helps users to learn bad programming practices regarding blocks. So in v2.1, a new ivar was added to `CCMenuItem`: `releaseBlockAtCleanup`. On v2.1, this ivar has a default value of `YES`, but in v2.2 it will be changed to `NO`.
