@@ -255,7 +255,24 @@ TODO
 
 ## `CCPhysicsSprite` ##
 
-TODO
+_Feature added in v2.1-beta1_
+
+The `PhysicsSprite` class that was created by the Box2d and Chipmunk templates was _promoted_ as a first citizen class inside cocos2d. Its new name is `CCPhysicsSprite`.
+
+Basically it binds a physics body (either a Box2d body or Chipmunk body) with a cocos2d sprite, and the sprite is automatically updated according to the `body` properties.
+
+How to use it:
+```objective-c
+// For Box2d
+b2Body *body = world->CreateBody(&bodyDef);
+CCPhysicsSprite *sprite = [CCPhysicsSprite spriteWithFile:@"grossini.png"];
+[sprite setBody:body];
+
+// For Chipmunk
+cpBody *body = cpBodyNew(1.0f, cpMomentForPoly(1.0f, num, verts, cpvzero));
+CCPhysicsSprite *sprite = [CCPhysicsSprite spriteWithFile:@"grossini.png"];
+[sprite setBody:body];
+```
 
 ## `CCPhysicsDebugNode` ##
 
