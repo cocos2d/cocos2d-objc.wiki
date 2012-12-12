@@ -158,7 +158,8 @@ To summarize, in v2.0 and v2.1, if you have a circular reference in the `CCMenuI
 
 Understanding circular references with blocks:
 ```objective-c
-// WRONG: Circular reference
+// WRONG WRONG WRONG
+// Circular reference
 @interface Sample
 -(id) init
 {
@@ -183,7 +184,8 @@ Understanding circular references with blocks:
 ```
 
 ```objective-c
-// OK: No circular reference 
+// OK OK OK
+// No circular reference 
 @interface Sample
 -(id) init
 {
