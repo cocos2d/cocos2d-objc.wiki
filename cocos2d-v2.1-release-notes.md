@@ -150,12 +150,73 @@ TODO
 
 ## `CCMenuItem` ##
 
-TODO
+cocos2d supports blocks in `CCMenuItem` objects. Since it easy very easy create circular references, a feature (bug) was introduced in v2.0: the block will be released at `cleanup` time.
+
+This "feature" helps users to prevent circular references. But in fact helps users in learning bad programming practices regarding blocks. So in v2.1, a new ivar was added to `CCMenuItem`: `releaseBlockAtCleanup`. On v2.1, this ivar has a default value of `YES`, but in v2.2 it will be changed to `NO`.
+
+Understanding circular references with blocks:
+```objective-c
+// WRONG: Circular reference
+@interface Sample
+-(id) init
+{
+	if( (self=[super init]) ) {
+		CCMenuItem *item = [CCMenuItemFont itemWithString:@"Press Me" block:^(id sender) {
+			// "self" is being retained by the "block",
+			// and the "block" is retained by the "item"
+			[self doSomething];
+		}
+							];
+		
+		// "item" is being retained by the "mennu"
+		CCMenu *menu = [CCMenu menuWithItems:item, nil];
+		
+		
+		// and the "menu" is being retained by "self"
+		[self addChild:menu];
+	}
+	return self;
+}
+@end
+```
+
+```objective-c
+// OK: No circular reference 
+@interface Sample
+-(id) init
+{
+	if( (self=[super init]) ) {
+		__block id copy_self = self;
+		CCMenuItem *item = [CCMenuItemFont itemWithString:@"Press Me" block:^(id sender) {
+			// the "block" is retained by the "item"
+			// but "self" is NOT being retained, since it uses "copy_self" instead.
+			[copy_self doSomething];
+		}
+							];
+		
+		// "item" is being retained by the "mennu"
+		CCMenu *menu = [CCMenu menuWithItems:item, nil];
+		
+		
+		// and the "menu" is being retained by "self"
+		[self addChild:menu];
+	}
+	return self;
+}
+@end
+```
 
 ## `CCRenderTexture` ##
 
 TODO
 
+## `CCPhysicsSprite` ##
+
+TODO
+
+## `CCPhysicsDebugNode` ##
+
+TODO
 
 
 ## OpenGL ES 2.0 ##
