@@ -184,6 +184,10 @@ CGPoint points[] = { {winSize.height/4,0}, {winSize.width,winSize.height/5}, {wi
 [draw drawPolyWithVerts:points count:sizeof(points)/sizeof(points[0]) fillColor:ccc4f(1,0,0,0.5) borderWidth:4 borderColor:ccc4f(0,0,1,1)];
 ```
 
+### Bugs ###
+Only convex filled polygons are supported in `drawPoly`. Support for concave polygons coming soon.
+
+
 ## `CCMenuItem` ##
 
 _Feature added in v2.1-beta4. In beta4 `releaseBlockAtCleanup` is disabled, but in rc0 it will be enabled again._
@@ -274,9 +278,21 @@ CCPhysicsSprite *sprite = [CCPhysicsSprite spriteWithFile:@"grossini.png"];
 [sprite setBody:body];
 ```
 
+If you are going to use it with Box2d, you should enable the following macro in Xcode: `CC_ENABLE_BOX2D_INTEGRATION`
+
+For Chipmunk, you should enable: `CC_ENABLE_CHIPMUNK_INTEGRATION`
+
+If you create a new Box2d or Chipmunk project from the templates, then those macros will be defined automatically by the templates.
+
 ## `CCPhysicsDebugNode` ##
 
-TODO
+_Feature added in v2.1-beta1_
+
+Node that draws all the physics objects.
+
+
+### Limitations ###
+Only supports Chipmunk. Box2d support is not planned for v2.1
 
 
 ## OpenGL ES 2.0 ##
