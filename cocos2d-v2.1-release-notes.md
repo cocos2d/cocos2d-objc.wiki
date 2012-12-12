@@ -233,7 +233,7 @@ Understanding circular references with blocks:
 -(id) init
 {
 	if( (self=[super init]) ) {
-		__block id copy_self = self;
+		__weak id copy_self = self;
 		CCMenuItem *item = [CCMenuItemFont itemWithString:@"Press Me" block:^(id sender) {
 			// the "block" is retained by the "item"
 			// but "self" is NOT being retained, since it uses "copy_self" instead.
