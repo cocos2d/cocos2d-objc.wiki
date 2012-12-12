@@ -278,9 +278,9 @@ CCPhysicsSprite *sprite = [CCPhysicsSprite spriteWithFile:@"grossini.png"];
 [sprite setBody:body];
 ```
 
-If you are going to use it with Box2d, you should enable the following macro in Xcode: `CC_ENABLE_BOX2D_INTEGRATION`
-
-For Chipmunk, you should enable: `CC_ENABLE_CHIPMUNK_INTEGRATION`
+If you plan to use it, you should define the following preprocessor macros:
+ - For Box2d define: `CC_ENABLE_BOX2D_INTEGRATION`
+ - For Chipmunk define: `CC_ENABLE_CHIPMUNK_INTEGRATION`
 
 If you create a new Box2d or Chipmunk project from the templates, then those macros will be defined automatically by the templates.
 
