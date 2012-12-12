@@ -182,7 +182,6 @@ for( int i=0; i < 10; i++)
 // Draw polygon
 CGPoint points[] = { {winSize.height/4,0}, {winSize.width,winSize.height/5}, {winSize.width/3*2,winSize.height} };
 [draw drawPolyWithVerts:points count:sizeof(points)/sizeof(points[0]) fillColor:ccc4f(1,0,0,0.5) borderWidth:4 borderColor:ccc4f(0,0,1,1)];
-//
 ```
 
 ## `CCMenuItem` ##
