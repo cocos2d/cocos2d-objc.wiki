@@ -288,7 +288,13 @@ If you create a new Box2d or Chipmunk project from the templates, then those mac
 
 _Feature added in v2.1-beta1_
 
-Node that draws all the physics objects.
+`CCPhysicsDebugNode` is a subclass of `CCDrawNode` that draws all the physics objects from a physics "world".
+It draws:
+ - AABBs
+ - Joints
+ - Shapes
+
+TODO
 
 
 ### Limitations ###
