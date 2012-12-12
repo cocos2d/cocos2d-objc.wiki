@@ -150,9 +150,11 @@ TODO
 
 ## `CCMenuItem` ##
 
-cocos2d supports blocks in `CCMenuItem` objects. Since it easy very easy create circular references, a feature (bug) was introduced in v2.0: the block will be released at `cleanup` time.
+cocos2d supports blocks in `CCMenuItem` objects. Since it is very easy create circular references, a feature (bug) was introduced in v2.0: the block will be released at `cleanup` time.
 
-This "feature" helps users to prevent circular references. But in fact helps users in learning bad programming practices regarding blocks. So in v2.1, a new ivar was added to `CCMenuItem`: `releaseBlockAtCleanup`. On v2.1, this ivar has a default value of `YES`, but in v2.2 it will be changed to `NO`.
+This "feature" helps users to prevent circular references. It also helps users to learn bad programming practices regarding blocks. So in v2.1, a new ivar was added to `CCMenuItem`: `releaseBlockAtCleanup`. On v2.1, this ivar has a default value of `YES`, but in v2.2 it will be changed to `NO`.
+
+To summarize, in v2.0 and v2.1, if you have a circular reference in the `CCMenuItem` object, cocos2d will break the circular reference for you (no memory leaks). But in v2.2 (or v3.0), cocos2d no longer will do that, and a big memory leak might occur in your game. So, check your blocks!
 
 Understanding circular references with blocks:
 ```objective-c
