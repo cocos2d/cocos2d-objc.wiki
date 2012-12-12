@@ -48,7 +48,7 @@ __Q__: I am not interested in JS at all, can I remove it from cocos2d ?
 __A__: JS is an __optional__ feature. It will only be included in your game if you create your game from the _cocos2d with JavaScript_ template.
 
 
-## Improved `CCFileUtils` ##
+## `CCFileUtils` ##
 
 _Features added in v2.1-beta4_
 
