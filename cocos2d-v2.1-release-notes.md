@@ -145,8 +145,45 @@ TODO
 
 ## `CCDrawNode` ##
 
-TODO
+_Feature added in v2.1-beta_
 
+`CCDrawNode` deprecates the drawing primitives like `ccDrawPoly`, `ccDrawPoint`, etc...
+This new node lets you draw primitives (Points, Segments and Polygons), but the following features:
+ - All the draw calls are batched (faster)
+ - It is antialiased
+ - No need to override the `draw` method (like in the old drawing primitives).
+
+New APIs:
+```objective-c
+@interface CCDrawNode
+/** draw a dot at a position, with a given radius and color */
+-(void)drawDot:(CGPoint)pos radius:(CGFloat)radius color:(ccColor4F)color;
+
+/** draw a segment with a radius and color */
+-(void)drawSegmentFrom:(CGPoint)a to:(CGPoint)b radius:(CGFloat)radius color:(ccColor4F)color;
+
+/** draw a polygon with a fill color and line color */
+-(void)drawPolyWithVerts:(CGPoint*)verts count:(NSUInteger)count fillColor:(ccColor4F)fill borderWidth:(CGFloat)width  borderColor:(ccColor4F)line;
+
+/** Clear the geometry in the node's buffer. */
+-(void)clear;
+@end
+```
+
+Example:
+```objective-c
+// create the Draw Node
+CCDrawNode *draw = [[CCDrawNode alloc] init];
+
+// Draw 10 circles
+for( int i=0; i < 10; i++)
+	[draw drawDot:ccp(winSize.width/2, winSize.height/2) radius:10*(10-i) color:ccc4f(CCRANDOM_0_1(), CCRANDOM_0_1(), CCRANDOM_0_1(), 1)];
+
+// Draw polygon
+CGPoint points[] = { {winSize.height/4,0}, {winSize.width,winSize.height/5}, {winSize.width/3*2,winSize.height} };
+[draw drawPolyWithVerts:points count:sizeof(points)/sizeof(points[0]) fillColor:ccc4f(1,0,0,0.5) borderWidth:4 borderColor:ccc4f(0,0,1,1)];
+//
+```
 
 ## `CCMenuItem` ##
 
