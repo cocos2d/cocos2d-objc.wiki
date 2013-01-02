@@ -259,7 +259,9 @@ Understanding circular references with blocks:
 
 TODO
 
-## `CCPhysicsSprite` ##
+## Improved Physics Support ##
+
+### `CCPhysicsSprite` ###
 
 _Feature added in v2.1-beta1_
 
@@ -286,7 +288,7 @@ If you plan to use it, you should define the following preprocessor macros:
 
 If you create a new Box2d or Chipmunk project from the templates, then those macros will be defined automatically by the templates.
 
-## `CCPhysicsDebugNode` ##
+### `CCPhysicsDebugNode` ###
 
 _Feature added in v2.1-beta1_
 
@@ -296,7 +298,17 @@ It draws:
  - Joints
  - Shapes
 
-TODO
+How to use it:
+```objective-c
+// All the space objects are going to be drawn.
+cpSpace *space = cpSpaceNew();
+CCPhysicsDebugNode *debugLayer = [CCPhysicsDebugNode debugNodeForCPSpace:space];
+[self addChild:debugLayer z:10];
+
+// to turn it off, just remove debugLayer from the scene graph, or set it as invisible. eg:
+debugLayer.visible = NO;
+```
+
 
 
 ### Limitations ###
@@ -304,10 +316,6 @@ Only supports Chipmunk. Box2d support is not planned for v2.1
 
 
 ## OpenGL ES 2.0 ##
-
-TODO
-
-## Improved Physics Integration ##
 
 TODO
 
