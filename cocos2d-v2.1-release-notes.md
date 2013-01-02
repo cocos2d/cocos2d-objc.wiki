@@ -317,9 +317,9 @@ _Feature added in v2.1-rc0_
 
 This feature is disabled by default, but it will be enabled in v2.2 (or v3.0).
 To enable it, edit `ccConfig.h` and define:
-`
+```c
 #define CC_CASCADING_OPACITY 1
 #define CC_CASCADING_COLOR 1
-`
+```
 Basically it propagates the opacity and color to its children.
 
