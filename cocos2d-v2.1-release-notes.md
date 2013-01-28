@@ -1,18 +1,19 @@
 ## v2.1 new features ##
 
-* Includes cocos2d and Chipmunk JavaScript bindings. Compatible with Chipmunk-JS and cocos2d-html5.
+* Includes cocos2d and Chipmunk JavaScript bindings. Compatible with [https://github.com/josephg/Chipmunk-js](Chipmunk-JS) and [http://cocos2d-html5.org](cocos2d-html5).
 * Better integration with physics engines with `CCPhysicsSprite` and `CCPhysicsDebugNode`
 * Better way to draw primitives by using `CCDrawNode`
 * Improved `CCFileUtils`:
   * Support for iPhone 5 resources
   * Option to search on folders instead of using suffixes
+  * Added _lookup filenames_ dictionary. Useful for cross-platform development.
 * New `CCClippingNode`
 * Gestures support for OS X
 * Autorendering support in `CCRenderTexture`
 * `CCScheduler` can also schedule blocks 
 * Better OpenGL ES 2.0 code
 * Support of cascading `opacity` and `color`
-* Supports PVR v3 file format
+* Supports PVR v3 file format, with auto premultiplied-alpha support
 
 
 ## JavaScript Bindings ##
@@ -51,7 +52,7 @@ __A__: JS is an __optional__ feature. It will only be included in your game if y
 
 ## `CCFileUtils` ##
 
-_Features added in v2.1-beta4_
+_Features added in v2.1-beta4 and v2.1-rc0_
 
 ### Resources folders ###
 `CCFileUtils` has the option to search resources in folders, instead of suffixes. By default cocos2d it still uses suffixes.
@@ -140,6 +141,23 @@ example:
 NSString *fullpath = [fileutils fullPathFromRelativePathIgnoringResolutions:@"background_music.mp3"];
 ```
 
+### filename Lookup dictionary ###
+
+This feature was added with cross-platform support in mind. Useful if you are using JS bindings, or using any Obj-C cross-platform toolchain like [http://www.yeecco.com/stella/features](Stella SDK), [http://www.apportable.com/](Apportable), [Noodle Cake](http://www.noodlecake.com/publishing/) or [Djinnworks Game Engine](http://www.djinnworks.at/?page_id=348).
+
+```objective-c
+// How to use it:
+[fileutils  loadFilenameLookupDictionaryFromFile:@"filenames.plist"];
+```
+And _filenames.plist_ is file that contains a dictionary of filenames.
+Example of a valid .plist file: [https://github.com/cocos2d/cocos2d-js-tests/blob/master/tests/FileUtils/lookup-mobile.plist](lookup-mobile.plist)
+
+It is useful it you create want to use different assets formats for the different platforms. 
+For iOS you might want to use the .caf file format for sounds, but for Android you might want to use .ogg. 
+Another common example is texture formats. On iOS you might want to use PVRTC, but on Android you might want to use ETC2. 
+So, instead of adding `#ifdef` in your code, you can simple crete one of these dictionaries for each of the supported platforms.
+
+
 ## `CCClippingNode` ##
 
 TODO
@@ -191,8 +209,7 @@ Only convex filled polygons are supported in `drawPoly`. Support for concave pol
 
 ## `CCMenuItem` ##
 
-_Feature added in v2.1-beta4. In beta4 `releaseBlockAtCleanup` is disabled, but in rc0 it will be enabled again._
-
+_Feature added in v2.1-beta4. In beta4 `releaseBlockAtCleanup` it was disabled disabled, but in rc0 it was enabled again._
 
 cocos2d supports blocks in `CCMenuItem` objects. Since it is very easy create circular references, a feature (bug) was introduced in v2.0: the block will be released at `cleanup` time.
 
@@ -323,13 +340,19 @@ TODO
 
 _Feature added in v2.1-rc0_
 
-This feature is disabled by default, but it will be enabled in v2.2 (or v3.0).
-To enable it, edit `ccConfig.h` and define:
-```c
-#define CC_CASCADING_OPACITY 1
-#define CC_CASCADING_COLOR 1
+This feature propagates the opacity and color to its children.
+Two new properties were added in the `CCRGBAProtocol` protocol:
+```objective-c
+@property (nonatomic) BOOL cascadeColor;
+@property (nonatomic) BOOL cascadeOpacity;
 ```
-Basically it propagates the opacity and color to its children.
+
+If you enable them, then color and opacity will be propagated to its children. And their children will propagate it if those properties are enabled, and so on.
+
+By default, those 2 properties are disabled in all nodes with the following exceptions:
+
+* `CCMenu`, `CCLabelBMFont`, `CCMenuItemImage`: `opacity` and `color` and propagated in these 3 nodes.
+
 
 ## PVR v3 file format support ##
 
