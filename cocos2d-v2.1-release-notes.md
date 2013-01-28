@@ -143,14 +143,14 @@ NSString *fullpath = [fileutils fullPathFromRelativePathIgnoringResolutions:@"ba
 
 ### filename Lookup dictionary ###
 
-This feature was added with cross-platform support in mind. Useful if you are using JS bindings, or using any Obj-C cross-platform toolchain like [http://www.yeecco.com/stella/features](Stella SDK), [http://www.apportable.com/](Apportable), [Noodle Cake](http://www.noodlecake.com/publishing/) or [Djinnworks Game Engine](http://www.djinnworks.at/?page_id=348).
+This feature was added with cross-platform support in mind. Useful if you are using JS bindings, or using any Obj-C cross-platform toolchain like [Stella SDK](http://www.yeecco.com/stella/features), [Apportable](http://www.apportable.com/), [Noodle Cake](http://www.noodlecake.com/publishing/) or [Djinnworks Game Engine](http://www.djinnworks.at/?page_id=348).
 
 ```objective-c
 // How to use it:
 [fileutils  loadFilenameLookupDictionaryFromFile:@"filenames.plist"];
 ```
 And _filenames.plist_ is file that contains a dictionary of filenames.
-Example of a valid .plist file: [https://github.com/cocos2d/cocos2d-js-tests/blob/master/tests/FileUtils/lookup-mobile.plist](lookup-mobile.plist)
+Example of a valid .plist file: [lookup-mobile.plist](https://github.com/cocos2d/cocos2d-js-tests/blob/master/tests/FileUtils/lookup-mobile.plist)
 
 It is useful it you create want to use different assets formats for the different platforms. 
 For iOS you might want to use the .caf file format for sounds, but for Android you might want to use .ogg. 
