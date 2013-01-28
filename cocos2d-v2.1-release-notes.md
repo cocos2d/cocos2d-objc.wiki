@@ -14,6 +14,8 @@
 * Better OpenGL ES 2.0 code
 * Support of cascading `opacity` and `color`
 * Supports PVR v3 file format, with auto premultiplied-alpha support
+* Stackable `position` actions
+* Objects uses the '_' prefix for ivars. It is no longer used as a suffix.
 
 
 ## JavaScript Bindings ##
@@ -118,7 +120,6 @@ Or that you want to use the ipad resource folder for your Mac game:
 ```objective-c
 [[fileutils directoriesDict] setObject:@"resources-ipad" forKey:kCCFileUtilsMac];
 ```
-
 
 ### Search Paths ###
 
