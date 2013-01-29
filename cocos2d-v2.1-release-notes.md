@@ -309,7 +309,7 @@ id action2 = [CCMoveBy actionWithDuration:2 position:ccp(0,200)];
 
 __BACKWARD INCOMPATIBLE FEATURE__
 
-Apple used to [discourage developers the use `_` as prefix](http://developer.apple.com/library/mac/#documentation/Cocoa/Conceptual/CodingGuidelines/Articles/NamingBasics.html#//apple_ref/doc/uid/20001281) for the ivars to prevent conflicts with Apple's classes. In September 2012 Apple reverted that, and now Apple encourages developers to use `_` as prefix for the ivars. 
+Apple used to [discourage developers the use `_` as prefix](http://developer.apple.com/library/mac/#documentation/Cocoa/Conceptual/CodingGuidelines/Articles/NamingBasics.html#//apple_ref/doc/uid/20001281) for the ivars to prevent conflicts with Apple's classes. Recently Apple reverted that, and now it encouraging developers to use `_` as prefix for the ivars. In fact modern Xcode clang compilers auto-generate ivars with `_` as prefix.
 
 So, all the ivars in cocos2d were renamed. Instead of using `_` as a suffix, `_` is being used as a prefix.
 
