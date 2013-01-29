@@ -1,5 +1,5 @@
 ## Misc information ##
-* Api Reference: [v2.1 API Reference](http://www.cocos2d-iphone.org/api-ref/2.1.0/)
+* API Reference: [v2.1 API Reference](http://www.cocos2d-iphone.org/api-ref/2.1.0/)
 * Download: [cocos2d-iphone download](http://www.cocos2d-iphone.org/download)
 * Full Changelog: [cocos2d-iphone Changelog](https://github.com/cocos2d/cocos2d-iphone/blob/develop-v2/CHANGELOG)
 
@@ -309,10 +309,9 @@ id action2 = [CCMoveBy actionWithDuration:2 position:ccp(0,200)];
 
 __BACKWARD INCOMPATIBLE FEATURE__
 
-During many years Apple recommended developers NOT to use `_` as prefix for the ivars to prevent conflicts with Apple's classes.
-But in September 2012 Apple, changed its recommendation and now Apple encourage developers to use `_` as prefix for the ivars.
+Apple used to (discourage developers the use `_` as prefix)[http://developer.apple.com/library/mac/#documentation/Cocoa/Conceptual/CodingGuidelines/Articles/NamingBasics.html#//apple_ref/doc/uid/20001281] for the ivars to prevent conflicts with Apple's classes. In September 2012 Apple reverted that, and now Apple encourages developers to use `_` as prefix for the ivars. 
 
-So, all the ivars in cocos2d were renamed. Instead of using `_` as a suffix, it is being used as a prefix.
+So, all the ivars in cocos2d were renamed. Instead of using `_` as a suffix, `_` is being used as a prefix.
 
 How to migrate your code to v2.1:
 ```objective-c
