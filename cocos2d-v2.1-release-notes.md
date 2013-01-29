@@ -36,7 +36,8 @@ __Q__: Why did you choose JavaScript and not Lua, Python or XXX ?
 __A__: We chose it because it is easy to embed, fast, with a small footprint, and it gives us __portability to the Web__.
 
 __Q__: What do you mean by __portability to the Web__ ?  
-__A__: It means that you can run your code on any web browser. We ported the cocos2d JS API and the Chipmunk JS API to the Web ( [cocos2d-html5](http://www.cocos2d-html5.org) and [Chipmunk-JS](https://github.com/josephg/Chipmunk-js) ), and to Android as well with [cocos2d-x](http://www.cocos2d-x.org) . So if you develop your game using our JS API, you can run your game on Web and on Android without additional development costs. As a proof of it, here are 4 demos than run on iOS, Android and Web:
+__A__: It means that you can run your code on any web browser. We ported the cocos2d JS API and the Chipmunk JS API to the Web ( [cocos2d-html5](http://www.cocos2d-html5.org) and [Chipmunk-JS](https://github.com/josephg/Chipmunk-js) ), and to Android as well with [cocos2d-x](http://www.cocos2d-x.org) . So if you develop your game using our JS API, you can run your game on Web and on Android without additional development costs. As a proof of it, here are 5 demos than run on iOS, Android and Web:
+* [Crystal Craze](http://www.cocos2d-iphone.org/t/js-tests/games/CrystalCraze/Published-HTML5/)
 * [Watermelon With Me](http://www.cocos2d-iphone.org/t/js-tests/games/WatermelonWithMe/)
 * [CocosDragon](http://www.cocos2d-iphone.org/t/js-tests/games/CocosDragonJS/Published%20files%20HTML5/)
 * [Moon Warriors](http://www.cocos2d-iphone.org/t/js-tests/games/MoonWarriors/)
