@@ -292,6 +292,7 @@ Stackable actions:
 ```objective-c
 // The following code will run 2 MoveBy actions on the same sprite.
 // After 2 seconds, the sprite position will be (200,200).
+// WARNING: In 2.0 the end position will be (0,200), and not (200,200)
 id action1 = [CCMoveBy actionWithDuration:2 position:ccp(200,0)];
 id action2 = [CCMoveBy actionWithDuration:2 position:ccp(0,200)];
 [sprite runAction:action1];
