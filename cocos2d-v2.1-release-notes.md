@@ -277,6 +277,52 @@ Understanding circular references with blocks:
 
 TODO
 
+## Stackable Actions ##
+
+__BACKWARD INCOMPATIBLE FEATURE__
+
+All the actions that modify the `position` property are stackable. That means that if you run a `CCMoveBy` action and a `CCJumpBy` action at the same time on the same node, the result will be the sum of both actions.
+Stackable actions:
+* `CCMoveBy`, `CCMoveTo`
+* `CCJumpBy`, `CCJumpTo`
+* `CCBezierBy`, `CCBezierTo`
+* `CCCatmullRomBy`, `CCCatmullRomTo`
+* `CCCardinalSplineBy`, `CCCardinalSplineBy`
+
+```objective-c
+// The following code will run 2 MoveBy actions on the same sprite.
+// After 2 seconds, the sprite position will be (200,200).
+id action1 = [CCMoveBy actionWithDuration:2 position:ccp(200,0)];
+id action2 = [CCMoveBy actionWithDuration:2 position:ccp(0,200)];
+[sprite runAction:action1];
+[sprite runAction:action2];
+```
+
+## ivars using '_' as prefix ##
+
+__BACKWARD INCOMPATIBLE FEATURE__
+
+During many years Apple recommended developers NOT to use `_` as prefix for the ivars to prevent conflicts with Apple's classes.
+But in September 2012 Apple, changed its recommendation and now Apple encourage developers to use `_` as prefix for the ivars.
+
+So, all the ivars in cocos2d were renamed. Instead of using `_` as a suffix, it is being used as a prefix.
+
+How to migrate your code to v2.1:
+```objective-c
+// My CCSprite subclass
+-(void) something
+{
+   // old code
+   color_ = ccWHITE;
+
+   // new code should be:
+   _color = ccWHITE;
+
+   // or better yet:
+   self.color = ccWHITE;
+}
+```
+
 ## Improved Physics Support ##
 
 ### `CCPhysicsSprite` ###
