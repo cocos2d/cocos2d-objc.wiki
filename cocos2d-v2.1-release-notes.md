@@ -5,7 +5,7 @@
 
 ## v2.1 new features ##
 
-* Includes cocos2d and Chipmunk JavaScript bindings. Compatible with [Chipmunk-JS](https://github.com/josephg/Chipmunk-js) and [cocos2d-html5](http://cocos2d-html5.org).
+* Includes cocos2d, Chipmunk and OpenGL JavaScript bindings. Compatible with [cocos2d-html5](http://cocos2d-html5.org), [Chipmunk-JS](https://github.com/josephg/Chipmunk-js) and [WebGL](http://www.khronos.org/webgl/)
 * Better integration with physics engines with `CCPhysicsSprite` and `CCPhysicsDebugNode`
 * Better way to draw primitives by using `CCDrawNode`
 * Improved `CCFileUtils`:
