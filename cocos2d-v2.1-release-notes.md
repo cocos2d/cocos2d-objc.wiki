@@ -164,10 +164,19 @@ For iOS you might want to use the .caf file format for sounds, but for Android y
 Another common example is texture formats. On iOS you might want to use PVRTC, but on Android you might want to use ETC2. 
 So, instead of adding `#ifdef` in your code, you can simple crete one of these dictionaries for each of the supported platforms.
 
-
 ## `CCClippingNode` ##
 
+_Feature added in v2.1-beta3_
+
 TODO
+
+## `CCDirector` ##
+
+_Feature added in v2.1-rc2_
+
+Added `-(void) popToSceneStackLevel:(NSUInteger)level;`. It allows you to pop to a certain scene from the scene stack.
+
+`-(void) popToRootScene;` will call `-(void) end;` if the current scene to the root one. Its implementation was changed. It simply calls `[self popToSceneStackLevel:1];`
 
 ## `CCDrawNode` ##
 
