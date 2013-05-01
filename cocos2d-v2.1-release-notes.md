@@ -313,6 +313,11 @@ id action2 = [CCMoveBy actionWithDuration:2 position:ccp(0,200)];
 [sprite runAction:action1];
 [sprite runAction:action2];
 ```
+To disable this feature, edit `ccConfig.h` file and do:
+```C
+// Should be 0 to disable it. Enabled by default
+#define CC_ENABLE_STACKABLE_ACTIONS 0
+```
 
 ## ivars using '_' as prefix ##
 
