@@ -433,3 +433,9 @@ cocos2d will correctly set the premultiplied alpha value for the textures for PV
 // This function is NO longer needed for PVRv3
 [CCTexture2D PVRImagesHavePremultipliedAlpha:bool];
 ```
+
+## Xcode ##
+_Feature added in v2.1-rc2_
+
+`CoreText.Framework` needs to be added in "Link Binary with Libraries". Otherwise it won't link.
+`CoreText` is needed to support dynamically loading TTF fonts in runtime.
