@@ -439,3 +439,7 @@ _Feature added in v2.1-rc2_
 
 `CoreText.Framework` needs to be added in "Link Binary with Libraries". Otherwise it won't link.
 `CoreText` is needed to support dynamically loading TTF fonts in runtime.
+
+![CoreText.Framework](https://lh6.googleusercontent.com/-TGrad3Uyttk/UY2EiijGi-I/AAAAAAAAuMg/LWYKRde4Xtc/s400/CoreTextFramework.png)
+
+
