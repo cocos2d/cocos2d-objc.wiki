@@ -21,6 +21,7 @@
 * Supports PVR v3 file format, with auto premultiplied-alpha support
 * Stackable `position` actions
 * Objects uses the '_' prefix for ivars. It is no longer used as a suffix.
+* `CCLabelTTF` supports stroke and shadow
 
 
 ## JavaScript Bindings ##
@@ -222,6 +223,48 @@ CGPoint points[] = { {winSize.height/4,0}, {winSize.width,winSize.height/5}, {wi
 ### Bugs ###
 Only convex filled polygons are supported in `drawPoly`. Support for concave polygons coming soon.
 
+## `CCLabelTTF` ##
+_Feature added in v2.1-final_
+
+cocos2d supports stroke and shadow in `CCLabelTTF`. Also a new API was added to create labels: `CCLabelTTF labelWithString:(NSString*)label fontDefinition:(CCFontDefinition*)fontDefinition`
+
+Example:
+```objective-c
+CCFontDefinition *tempDefinition = [[CCFontDefinition alloc]initWithFontName:@"Helvetica" fontSize:32];
+
+tempDefinition.dimensions    = CGSizeMake(0,0);
+tempDefinition.alignment     = kCCTextAlignmentRight;
+tempDefinition.vertAlignment = kCCVerticalTextAlignmentTop;
+tempDefinition.lineBreakMode = kCCLineBreakModeWordWrap;
+
+// shadow
+CGSize shadowOffset;
+shadowOffset.width  = 7;
+shadowOffset.height = 7;
+[tempDefinition enableShadow:true];
+[tempDefinition setShadowBlur: 1.0];
+[tempDefinition setShadowOffset:shadowOffset];
+
+// stroke
+ccColor3B strokeColor;
+strokeColor.r = 0;
+strokeColor.g = 0;
+strokeColor.b = 255;
+[tempDefinition enableStroke:true];
+[tempDefinition setStrokeColor:strokeColor];
+[tempDefinition setStrokeSize:1];
+
+// fill color
+ccColor3B fillColor;
+fillColor.r = 255;
+fillColor.g = 0;
+fillColor.b = 0;
+tempDefinition.fontFillColor = fillColor;
+
+CCLabelTTF *shadowLabel =[CCLabelTTF labelWithString:@"Test Shadow" fontDefinition:tempDefinition];
+shadowLabel.position = ccp(s.width/2,s.height/2 );
+[self addChild:shadowLabel];
+```
 
 ## `CCMenuItem` ##
 
