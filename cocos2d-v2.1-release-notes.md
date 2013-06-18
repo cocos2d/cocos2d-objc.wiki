@@ -1,7 +1,7 @@
 ## Misc information ##
 * API Reference: [v2.1 API Reference](http://www.cocos2d-iphone.org/api-ref/2.1.0/)
 * Download: [cocos2d-iphone download](http://www.cocos2d-iphone.org/download)
-* Full Changelog: [cocos2d-iphone Changelog](https://github.com/cocos2d/cocos2d-iphone/blob/develop-v2/CHANGELOG)
+* Full Changelog: [cocos2d-iphone Changelog](https://github.com/cocos2d/cocos2d-iphone/blob/release-2.1-rc2/CHANGELOG)
 
 ## v2.1 new features ##
 
