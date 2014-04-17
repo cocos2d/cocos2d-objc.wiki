@@ -1,6 +1,6 @@
-# Cocos2D 3.1 Alpha Notes:
+# Cocos2D 3.1.0-alpha Notes:
 
-Shortly after the release of Cocos2D 3.0.0.rc1, the Cocos2D team has been working on the major features of 3.1. The biggest changes have been related to rendering, and nearly all of the OpenGL code in Cocos2D has been upgraded and replaced. A lot of great improvements have come out of this!
+Shortly after the release of Cocos2D 3.0.0-rc.1, the Cocos2D team has been working on the major features of 3.1. The biggest changes have been related to rendering, and nearly all of the OpenGL code in Cocos2D has been upgraded and replaced. A lot of great improvements have come out of this!
 
 * **Automatic batching:** No need to use CCSpriteBatchNodes anymore. Everything from sprites, to particles, to gradients are automatically batched when possible!
 * **Visibility Culling:** Draw calls are expensive. Don't waste time drawing sprites that aren't even on the screen.
