@@ -1,6 +1,6 @@
 Welcome to the cocos2d-iphone wiki!
 
-Slembcke`s articles:
+Articles:
 
 * [[CustomRenderingQuickGuide]] - A short introduction to using custom rendering in Cocos2D 3.1.
 
