@@ -170,14 +170,14 @@ mosterSprite.shaderUniforms[@"pointSize"] = [NSValue valueWithCGSize:CGSizeMake(
 
 Currently the following GLSL uniform types are supported:
 
-| GLSL Type | Expected Obj-C Type |
-| - | - |
-| `float` | `NSNumber` |
-| `vec2` | `[NSValue valueWithCGPoint:]`, `[NSValue valueWithCGSize:]`, `[NSValue valueWithGLKVector2:` |
-| `vec3` | `[NSValue valueWithGLKVector3:]` |
-| `vec4` | `[NSValue valueWithGLKVector4:]`, `CCColor` |
-| `mat4` | `[NSValue valueWithGLKMat4:]` |
-| `sampler2D` | `CCTexture` |
+GLSL Type | Expected Obj-C Type
+--- | ---
+`float` | `NSNumber`
+`vec2` | `[NSValue valueWithCGPoint:]`, `[NSValue valueWithCGSize:]`, `[NSValue valueWithGLKVector2:`
+`vec3` | `[NSValue valueWithGLKVector3:]`
+`vec4` | `[NSValue valueWithGLKVector4:]`, `CCColor`
+`mat4` | `[NSValue valueWithGLKMat4:]`
+`sampler2D` | `CCTexture`
 
 ## Custom OpenGL Code:
 
