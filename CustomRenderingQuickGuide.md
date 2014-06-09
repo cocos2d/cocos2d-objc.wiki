@@ -179,6 +179,22 @@ GLSL Type | Expected Obj-C Type
 `mat4` | `[NSValue valueWithGLKMat4:]`
 `sampler2D` | `CCTexture`
 
+### Automatic Texture Size Uniforms:
+
+When you set a texture uniform, Cocos2D will automatically pass the size of the texture in points and pixels as well. For example:
+
+```
+// In GLSL
+uniform sampler2D noiseTexture;
+uniform vec2 noiseTextureSize; // content size in points
+uniform vec2 noiseTexturePixelSize; // content size in pixels
+
+// In Objective-C you only have to pass the texture
+node.uniforms[@"noiseTexture] = [CCTexture textureNamed:@"noise.png"];
+```
+
+So Cocos2D will create a uniform named textureName + "Size" with the content size in points and textureName + "PixelSize" for the size in pixels. If you set either of these uniforms directly, that value will be used instead.
+
 ## Custom OpenGL Code:
 
 In order to perform automatic batching, the Cocos2D renderer will queue up several draw calls before executing them. This means that in order to execute arbitrary GL code, you must register it with the render queue so it will be executed at the right time. You can either wrap this code in a block or a method. The global sort order allows you to reorder drawing commands, but the default value is always 0. Sorting order is a topic for its own article later perhaps. The debug label is displayed in Xcode's GLES debugger. If your block is thread safe, you can tell the renderer that. The threaded renderer is not yet implemented in 3.1 and the flag is currently ignored.
