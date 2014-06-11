@@ -5,8 +5,8 @@ Scott:
 * Update the header version number.
 * Test and update the Xcode templates.
 * Test the install.sh script:
-** From a fresh Git checkout.
-** From the Git .zip archive download.
+ * From a fresh Git checkout.
+ * From the Git .zip archive download.
 * Make a Git tag for the release.
 * Make a new Git branch for the release (if necessary). 
 
