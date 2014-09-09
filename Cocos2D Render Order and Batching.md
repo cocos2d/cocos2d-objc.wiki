@@ -18,7 +18,7 @@ Custom rendering (using `CCNode.shaderUniforms`, custom render states, is covere
 
 ## Examples:
 
--> ![Cocos2DRenderOrder.svg](http://files.slembcke.net/temp/Cocos2DRenderOrder.svg) <-
+![Cocos2DRenderOrder.svg](http://files.slembcke.net/temp/Cocos2DRenderOrder.svg)
 
 Some things to note:
 
