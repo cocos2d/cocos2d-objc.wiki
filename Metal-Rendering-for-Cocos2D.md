@@ -34,7 +34,7 @@ Metal is *NOT* supported on the following devices:
 
 The lack of support for the iOS simulator is problematic. More on that later.
 
-## 2) Enable Metal Support in `ccConfig.h`:
+## 2) Enable Metal Support in ccConfig.h:
 
 Open ccConfig.h and change the define for `CC_ENABLE_METAL_RENDERING` to 1.2. Easiest step in the whole process!
 
