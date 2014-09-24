@@ -1,6 +1,6 @@
-# Metal Rendering for Cocos2D.
+# Metal Rendering for Cocos2D:
 
-Metal is a new high performance graphics API created by Apple for it's newer iOS devices. Starting in version 3.3, Cocos2D now offers an option for using Metal for rendering. The short term benefits of the Metal renderer will be small, but over time as the hardware support grows we could start adding more Metal specific features.
+Metal is a new high performance graphics API created by Apple for new iOS devices. Starting in Cocos2D 3.3, the Metal renderer is now an option. The short term benefits of the Metal renderer will be small, but over time as the hardware support grows we could start adding more Metal specific features.
 
 Some of the current benefits include:
 
@@ -10,7 +10,7 @@ Some of the current benefits include:
 
 There are some downsides to using Metal as well:
 
-* An extra platform to support and test. Supporting Metal only right now is not really an option.
+* Metal is an extra platform to support and test. Supporting Metal only right now is not really an option.
 * CCEffects have not been implemented for Metal yet.
 * CCClippingNode has not been implemented yet.
 * PVR texture files are not supported yet, and many internal formats will never be supported.
@@ -33,7 +33,7 @@ Metal is *NOT* supported on the following devices:
 * iPad Mini
 * iOS Simulator
 
-The lack of support for the iOS simulator is problematic. More on that later.
+The lack of Metal support for the iOS simulator is problematic. More on that later.
 
 ## 2) Enable Metal Support in `ccConfig.h`:
 
@@ -43,7 +43,7 @@ Open ccConfig.h and change the define for `CC_ENABLE_METAL_RENDERING` to 1.2. Ea
 
 (TODO: Can SB users skip this step if we update the templates?)
 
-First, you must add a header search path for the Metal shader compiler. In your app target's build settings locate the `Header Search Paths` option under the `Metal Compiler - Build Options` section. You need to add the `cocos2d/` directory to the search paths. It's the directory that contains the Cocos2D source and header files. For a SpriteBuilder project, the path should be `"$(SRCROOT)/Source/libs/cocos2d-iphone/cocos2d"`, but you should double check.
+First, you must add a header search path for the Metal shader compiler. In your app target's build settings locate the `Header Search Paths` option under the `Metal Compiler - Build Options` section. You need to add the `cocos2d/` directory to the search paths. This directory contains the Cocos2D source and header files. For a SpriteBuilder project, the path should be `"$(SRCROOT)/Source/libs/cocos2d-iphone/cocos2d"`, but you should double check.
 
 ![Metal header search paths](http://files.slembcke.net/upshot/upshot_LzYBxx9t.png)
 

@@ -2,13 +2,13 @@
 
 The Metal shading language is more powerful than GLSL, but also more complicated. You will want to be comfortable with GLSL first. Next you'll want to read the [Metal Shading Language Guide](https://developer.apple.com/library/ios/documentation/Metal/Reference/MetalShadingLanguageGuide/Introduction/Introduction.html). (The rest of this document assumes that you've read it!)
 
-One thing to keep in mind is that currently hardware support for Metal is relatively low. It's unlikely that you'll want to write a game that supports Metal only. As far as I can tell, it's currently not possible to specify that your app requires Metal support when submitting to the app store anyway. (See the bad reviews of Epic's Zen Garden demo crashing on the iPhone 5 for instance.) So if you want to support Metal, expect that you'll also need to support GL devices as well. Only use Metal for enhanced effects or performance, but not a requirement.
+One thing to keep in mind is that currently hardware support for Metal is relatively low. It's unlikely that you'll want to write a game that supports Metal only. As far as I can tell, it's currently not possible to specify that your app requires Metal support when submitting to the app store anyway. (See the bad reviews of Epic's Zen Garden demo crashing on the iPhone 5 for instance.) So if you want to support Metal, expect that you'll also need to support GL devices as well. Only use Metal for enhanced effects or performance -- do not require it.
 
 
 
 ## Metal Fragment Shaders:
 
-Starting with an example:
+Let's start with an example:
 
 ```
 struct MyStruct {
@@ -29,10 +29,10 @@ fragment half4 MyFunShaderFS(
 }
 ```
 
-This shader doesn't really do anything useful, but it does does many things you will want to do in your own shaders.
+This shader doesn't really do anything useful, but it does do many things you will want to do in your own shaders.
 
 * `CCFragData` is the struct type output by the standard vertex function. Unless you are writing your own vertex shader, you'll want to use this type.
-* If you define a `cc_GlobalUniforms` argument with the type `CCGlobalUniforms` then Cocos2D will pass it's built in global variables to your shader.
+* If you define a `cc_GlobalUniforms` argument with the type `CCGlobalUniforms` then Cocos2D will pass its built-in global variables to your shader.
 * You can define and pass your own struct types as well. It's recommended to put them in a header file so you can use them in both your Metal and ObjC code.
 * You can also pass "plain" float, vector or matrix values to a shader without wrapping them in a struct, but it's more efficient to pass your custom variables in a single struct argument.
 * `cc_MainTexture` is the name of the main texture passed by most Cocos2D node types.
@@ -46,7 +46,7 @@ This shader doesn't really do anything useful, but it does does many things you 
 
 ## Passing Shader Values From Objective-C:
 
-Passing shader values to Metal works very similar to how it works with GL using the `CCDirector.globalShaderUniforms` and `CCNode.shaderUniforms` dictionaries. There are couple of differences though. Firstly, Metal doesn't use "uniforms" exactly. Instead you pass addresses of memory buffers to your shaders and access your shader values that through the buffers. Cocos2D takes care of the hard parts, packing and synchronizing buffers, all you need to do is make sure the types match. Secondly, unlike with the GL renderer where you pass many individual values, with Metal you are encouraged to bundle many into a single struct and pass them all as a single argument.
+Passing shader values to Metal works very similarly to GL using the `CCDirector.globalShaderUniforms` and `CCNode.shaderUniforms` dictionaries. There are couple of differences though. Firstly, Metal doesn't use "uniforms" exactly. Instead you pass addresses of memory buffers to your shaders and access your shader values that through the buffers. Cocos2D takes care of the hard parts, packing and synchronizing buffers, all you need to do is make sure the types match. Secondly, unlike with the GL renderer where you pass many individual values, with Metal you are encouraged to bundle many into a single struct and pass them all as a single argument.
 
 Here is an example to pass values to `MyFunShaderFS()` above:
 
@@ -78,7 +78,7 @@ node.shaderUniforms[@"myTexture"] = texture;
 
 ## Metal Vertex Shaders:
 
-Cocos2D does not use a vertex descriptor for Metal, this simplifies Cocos2D and the vertex shaders a little bit. This is a little different than vertex shaders for GL.
+Cocos2D does not use a vertex descriptor for Metal, and this simplifies Cocos2D and the vertex shaders a little bit. Metal vertex shaders are a little different from vertex shaders for GL.
 
 ```
 vertex CCFragData CCVertexFunctionDefault(
