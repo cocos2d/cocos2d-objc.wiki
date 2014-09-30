@@ -1,5 +1,7 @@
 # Metal Rendering for Cocos2D:
 
+(See also: [Custom Metal Shaders](https://github.com/cocos2d/cocos2d-swift/wiki/Custom-Metal-Shaders))
+
 Metal is a new high performance graphics API created by Apple for new iOS devices. Starting in Cocos2D 3.3, the Metal renderer is now an option. The short term benefits of the Metal renderer will be small, but over time as the hardware support grows we could start adding more Metal specific features.
 
 Some of the current benefits include:
