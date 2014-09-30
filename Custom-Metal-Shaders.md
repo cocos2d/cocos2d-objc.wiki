@@ -1,5 +1,7 @@
 # Custom Metal Shaders:
 
+(See also: [Metal Rendering for Cocos2D](https://github.com/cocos2d/cocos2d-swift/wiki/Metal-Rendering-for-Cocos2D).)
+
 The Metal shading language is more powerful than GLSL, but also more complicated. You will want to be comfortable with GLSL first. Next you'll want to read the [Metal Shading Language Guide](https://developer.apple.com/library/ios/documentation/Metal/Reference/MetalShadingLanguageGuide/Introduction/Introduction.html). (The rest of this document assumes that you've read it!)
 
 One thing to keep in mind is that currently hardware support for Metal is relatively low. It's unlikely that you'll want to write a game that supports Metal only. As far as I can tell, it's currently not possible to specify that your app requires Metal support when submitting to the app store anyway. (See the bad reviews of Epic's Zen Garden demo crashing on the iPhone 5 for instance.) So if you want to support Metal, expect that you'll also need to support GL devices as well. Only use Metal for enhanced effects or performance -- do not require it.
