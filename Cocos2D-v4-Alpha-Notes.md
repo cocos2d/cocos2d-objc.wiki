@@ -14,8 +14,8 @@ This is a release for developers that are interested in testing out the new feat
 * **Viewports:** Viewports support rendering to a section of the screen with a custom projection. They also finally add a camera feature to Cocos2D so you can easily pan or zoom in a game. Combining the camera feature with custom projections makes it easy to implement proper perspective or parallax in a 2D game.
 * **Improved Metal Support:** The Metal renderer now supports PVR files and CCEffects.
 * **Improved Action Performance:** Performance for scenes with a lot of actions should be greatly improved.
-* **Simpler Cross-Platform Setup:** The iOS specific CCAppDelegate class is being replaced with CCSetup. Simpler to use, more flexible, and avoids duplicating setup code for all platforms.
-* **More UIKit (or AppKit) Friendly:** Cocos2D no longer hijacks the app delegate, and supports multiple Cocos2D views. Embedding Cocos2D in an existing UIKit application is as simple as creating a Cocos2D view and assigning a scene to it. This was *very* difficult to do in all past versions of Cocos2D.
+* **Simpler Cross-Platform Setup:** The iOS specific CCAppDelegate class is being replaced with CCSetup. Simpler to use, more flexible, and avoids duplicating setup code for all platforms. (See transition guide below)
+* **More UIKit (or AppKit) Friendly:** Cocos2D no longer hijacks the app delegate, and can now support multiple Cocos2D views in a single app. Embedding Cocos2D in an existing UIKit application is as simple as creating a Cocos2D view and assigning a scene to it. This was *very* difficult to do in all past versions of Cocos2D.
 
 ### What Is Not Done Yet:
 
@@ -93,7 +93,7 @@ This means that it will prefer a file with an explicit content scale that closel
 
 Renaming existing files is tedious, so I made a ruby script to help. It takes a single directory as an argument, and searches for Cocos2D graphics related files inside of it. For each one, it asks what to do.
 
-You'll want to peek at it's code. There are a configuration options you'll probably want to fiddle with. It's also set up to make the proper git commands which is handy.
+You'll want to peek at its code. There are configuration options you'll probably want to fiddle with. It's also set up to make the proper git commands which is handy.
 
 Check it out.
 
