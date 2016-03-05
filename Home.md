@@ -1,4 +1,4 @@
-Welcome to the cocos2d-iphone wiki!
+Welcome to the Cocos2D-ObjC wiki!
 
 ## Rendering:
 * [[CustomRenderingQuickGuide]] - A short introduction to using custom (GL) rendering in Cocos2D 3.1.
@@ -9,5 +9,4 @@ Welcome to the cocos2d-iphone wiki!
 * [[Custom Metal Shaders]] - A short introduction on writing custom Metal shaders.
 
 ## Release Notes:
-* [Cocos2D-3.1.0-beta Release Notes](https://github.com/cocos2d/cocos2d-iphone/wiki/Cocos2D-3.1-beta-notes)
-* [Cocos2D-3.1.0-alpha Release Notes](https://github.com/cocos2d/cocos2d-iphone/wiki/Cocos2D-3.1-Alpha-Notes)
+* [Cocos2D-3.5.0-RC Release Notes](https://github.com/cocos2d/cocos2d-iphone/wiki/Cocos2D-3.1-Alpha-Notes)
