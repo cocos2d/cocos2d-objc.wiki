@@ -46,6 +46,7 @@ Also, all releases will be incremental now. Unfortunately, there will be no v4 f
    * CCRenderTexture shader is now forwarded to sprite.
    * Most of the private headerss in core cocos2d are now merged with public ones. It is done due to maintaing cocos2d reputation as a very customizable engine.
    * Tilemap offset bug fixed.
+   * Text field bug fixed.
 
 
 Currently default branch in github repo is still 3.4.9, but I hope @birkemose will allow me to make 3.5 the default one. 3.5 is currently sit in develop-v3.5 branch. I didn't have time to port cocos2d-tests to modern cocos2d ideology, but most of them are available to run. I will port cocos2d-tests application soon. So if you want to try 3.5 out you should download official installer, and create a start-up project with the config you need.
