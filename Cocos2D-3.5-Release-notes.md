@@ -48,8 +48,7 @@ Also, all releases will be incremental now. Unfortunately, there will be no v4 f
    * Tilemap offset bug fixed.
    * Text field bug fixed.
 
-
-Currently default branch in github repo is still 3.4.9, but I hope @birkemose will allow me to make 3.5 the default one. 3.5 is currently sit in develop-v3.5 branch. I didn't have time to port cocos2d-tests to modern cocos2d ideology, but most of them are available to run. I will port cocos2d-tests application soon. So if you want to try 3.5 out you should download official installer, and create a start-up project with the config you need.
+So if you want to try 3.5 out you should download official installer, and create a start-up project with the config you need.
 
 <img src ="https://camo.githubusercontent.com/d1bc65e21099cf0c66faf77aa63f73847f4501bc/68747470733a2f2f692e6779617a6f2e636f6d2f63343765343264383936633831333832613561356364653532633039656562382e706e67"/>
 
