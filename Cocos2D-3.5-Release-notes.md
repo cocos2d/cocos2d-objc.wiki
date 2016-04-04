@@ -1,16 +1,16 @@
-Since 3.5 Cocos2D is going to change ideology a bit. First of all, Android support is gone. It happened due to Apportable company bankraptcy, they were providing the UIKit implementation for Android, but it broken since XCode 7.2. Android support is unlikely to be back. Now Cocos2D is fully Apple-oriented with rich Metal support and other cool features that are available only on Apple platform.
+Since 3.5 Cocos2D is going to change ideology a bit. First of all, Android support is gone. It happened due to Apportable company bankruptcy, they were providing the UIKit implementation for Android, but it broken since XCode 7.2. Android support is unlikely to be back. Now Cocos2D is fully Apple-oriented with rich Metal support and other cool features that are available only on Apple platform.
 
 Cocos2D is now splitted into core, -ext and -ui modules. Cocos2D-ObjC is no more a monster which contains many dependencies and can't be integrated and used easily. Now cocos2d can be a drop-in solution, you just need to add folders to your project - that's it. It makes it very easy to create CocoaPods or Carthage integration.
 
 ObjectAL is no more a part of an engine. First of all due to ideology changes, secondly due to Apple marked it as deprecated since iOS 9, and since Cocos2D-ObjC is Apple oriented, many people will want to use AV* classes for sound purposes, so we should not ship ObjectAL in one bundle with Cocos2D. But it is still available if you really want to use it. You will need to integrate ObjectAL itself and then add extension for it from -ext.
 
-SpriteBuilder is not included by default anymore. It is still supported, but an option since 3.5.
+SpriteBuilder is not included by default anymore. It is still supported, but an option since 3.5. Also, since SpriteBuilder is not maintained by community or Apportable, we are working on our own GUI Editor, CocosBuilder. It is already based on 3.5 and stable release is coming shortly after cocos2d 3.5 stable release.
 
 Chipmunk is an option too. First of all: not every cocos2d game uses physics. Secondly: even if the game uses physics, a lot people prefer Box2D over Chipmunk, so it makes no sense to ship it by default with cocos2d, it is now an extension. 
 
 Unfortunately, due to existing architechture, a lot of extension support is done via conditional compilation, so you will have to trigger that in ccConfig. Nothing else we can do about it.
 
-Also, all releases will be incremental now. Unfortunately, there will be no v4 for now. Even if backwards compatibility will broke it will be a matter of changing a few lines in code. Backwards compatibility are guaranteed for now, either with existing project and SpriteBuilder, and yes, 3.5 is fully SB integrated.
+Also, all releases will be incremental now. Even if backwards compatibility will broke it will be a matter of changing a few lines in code. Backwards compatibility are guaranteed for now, either with existing project and SpriteBuilder, and yes, 3.5 is fully SB integrated.
 
 **Full changelog for 3.5:**    
 
@@ -23,7 +23,7 @@ Also, all releases will be incremental now. Unfortunately, there will be no v4 f
    * 3D Touch support.
    * App thinning support.
    * CCTouch are gone, touch dispatching is gone too, so perfomance on this is much better. Native touches are now used instead.
-   * CCTransition are now meant to be overriden. Creating custom trunstions is easy as ever. Small refactoring required - Rename CCTransition to CCDefaultTransition everywhere.
+   * CCTransition are now meant to be overriden. Creating custom trunstions is easy as ever. **Small refactoring required** - Rename CCTransition to CCDefaultTransition everywhere.
    * ObjectAL is not shipped in bundle with Cocos2D anymore, because it is marked as deprecated by Apple. You are free to choose now, which sound engine you prefer.
    * Chipmunk physics is an option now. There are still a lot of love paid for Box2D. You are not forced to use particular physics engine anymore. Chipmunk is still available and integrated, but served as extension.
    * CCLayoutBox takes transformations into account.
